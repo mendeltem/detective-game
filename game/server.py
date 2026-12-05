@@ -157,7 +157,10 @@ class Handler(BaseHTTPRequestHandler):
 
 def main():
     start(CONFIG["case"])
-    srv = ThreadingHTTPServer(("127.0.0.1", CONFIG["port"]), Handler)
+    try:
+        srv = ThreadingHTTPServer(("127.0.0.1", CONFIG["port"]), Handler)
+    except OSError:
+        sys.exit("Port %d is already used by another program. Start with another one:  DETECTIVE_PORT=8778 ./run.sh" % CONFIG["port"])
     print("Detective game: http://127.0.0.1:%d" % CONFIG["port"])
     print("Language model: %s" % (("%s at %s" % (CONFIG["llm_model"], CONFIG["llm_url"])) if STATE["llm"]
                                   else "not reachable -> topic buttons instead of free questions"))

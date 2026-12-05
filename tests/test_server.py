@@ -8,7 +8,11 @@ import time
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PORT = 8792
+import socket
+_s = socket.socket()
+_s.bind(("127.0.0.1", 0))          # ask the system for a free port, so the test never meets a running program
+PORT = _s.getsockname()[1]
+_s.close()
 
 
 def post(path, body=None):
