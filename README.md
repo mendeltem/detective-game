@@ -7,7 +7,7 @@ The game texts are German. Everything runs locally; nothing is sent to the inter
 ## Install (Ubuntu)
 
 ```bash
-git clone <repository address>
+git clone https://github.com/mendeltem/detective-game.git
 cd detective-game
 ./install.sh            # game only
 ./install.sh --model    # also installs Ollama (if missing) and downloads the language model, about 6.6 GB
@@ -33,6 +33,15 @@ The header of the page shows which mode is active. The default model is `qwen3.5
 - Everything you find out lands in the notebook on the right.
 - In a conversation you can also lay a notebook entry before the person ("Hinweis vorlegen"). Liars change their story when shown the right entry.
 - "Anklage erheben": name culprit, weapon and motive. An accusation only counts with two notebook entries each as proof, so guessing does not win.
+
+## Cases
+
+| Case | Setting | State |
+|---|---|---|
+| `case01` Die stehengebliebene Uhr | country house, 1894 | written and played by hand |
+| `case02` Der gestrichene Monolog | small theatre, 1926 | written by an agent as a test of the case-writing tools; passes all checks, but not yet polished (known weak points: one coincidence in the plot, a contradiction that is cheap to reach, one long route through the house) |
+
+The start screen offers the other case as a button.
 
 ## Check that it works
 

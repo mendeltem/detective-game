@@ -1,0 +1,307 @@
+[
+ {
+  "person": "kessel",
+  "text": "Wo hielten Sie sich zur Tatzeit auf?",
+  "topic": "alibi"
+ },
+ {
+  "person": "kessel",
+  "text": "Können Sie belegen, an welchem Platz Sie den zweiten Akt verbrachten?",
+  "topic": "alibi"
+ },
+ {
+  "person": "kessel",
+  "text": "Schildern Sie mir, was nach der Dunkelheit gespielt wurde.",
+  "topic": "probe"
+ },
+ {
+  "person": "kessel",
+  "text": "Brauchte die Schauspielerin beim Brief Ihre Hilfe mit dem Text?",
+  "topic": "probe"
+ },
+ {
+  "person": "kessel",
+  "text": "Stammt dieses Schauspiel wirklich aus Ihrer Feder?",
+  "topic": "stueck"
+ },
+ {
+  "person": "kessel",
+  "text": "Hat ein anderer an dem Drama mitgearbeitet?",
+  "topic": "stueck"
+ },
+ {
+  "person": "kessel",
+  "text": "Verstanden Sie sich gut mit dem Toten?",
+  "topic": "victim"
+ },
+ {
+  "person": "kessel",
+  "text": "Gab es Ärger zwischen Ihnen und dem Theaterleiter?",
+  "topic": "victim"
+ },
+ {
+  "person": "kessel",
+  "text": "Bemerkten Sie irgendetwas Merkwürdiges?",
+  "topic": "seen_heard"
+ },
+ {
+  "person": "kessel",
+  "text": "Drang ein Geräusch bis zu Ihnen hinunter?",
+  "topic": "seen_heard"
+ },
+ {
+  "person": "kessel",
+  "text": "Wer war es Ihrer Meinung nach?",
+  "topic": "suspicion"
+ },
+ {
+  "person": "kessel",
+  "text": "Auf wen tippen Sie als Mörder?",
+  "topic": "suspicion"
+ },
+ {
+  "person": "kessel",
+  "text": "Trinken Sie lieber Kaffee oder Tee?",
+  "topic": "unknown"
+ },
+ {
+  "person": "voss",
+  "text": "An welchem Ort hielten Sie sich während der Dunkelheit auf?",
+  "topic": "alibi"
+ },
+ {
+  "person": "voss",
+  "text": "Kann jemand bezeugen, wo Sie um zwanzig vor neun standen?",
+  "topic": "alibi"
+ },
+ {
+  "person": "voss",
+  "text": "Welche Szene kam, sobald die Lampen wieder brannten?",
+  "topic": "probe"
+ },
+ {
+  "person": "voss",
+  "text": "Wurde die Stelle mit dem Brief ausgelassen?",
+  "topic": "probe"
+ },
+ {
+  "person": "voss",
+  "text": "Bemerkten Sie irgendetwas Merkwürdiges?",
+  "topic": "seen_heard"
+ },
+ {
+  "person": "voss",
+  "text": "Kam eine Antwort, als Sie um Zündhölzer baten?",
+  "topic": "seen_heard"
+ },
+ {
+  "person": "voss",
+  "text": "Mochten Sie Ihren Chef?",
+  "topic": "victim"
+ },
+ {
+  "person": "voss",
+  "text": "Mit wem hat sich der Tote am Nachmittag gezankt?",
+  "topic": "victim"
+ },
+ {
+  "person": "voss",
+  "text": "Hatte man vor, Ihren Part einer Dame aus Berlin zu geben?",
+  "topic": "rolle"
+ },
+ {
+  "person": "voss",
+  "text": "Mussten Sie um Ihr Engagement fürchten?",
+  "topic": "rolle"
+ },
+ {
+  "person": "voss",
+  "text": "Wer war es Ihrer Meinung nach?",
+  "topic": "suspicion"
+ },
+ {
+  "person": "voss",
+  "text": "Auf wen tippen Sie als Mörder?",
+  "topic": "suspicion"
+ },
+ {
+  "person": "voss",
+  "text": "Welches Parfüm tragen Sie?",
+  "topic": "unknown"
+ },
+ {
+  "person": "giese",
+  "text": "An welchem Platz arbeiteten Sie zur Tatzeit?",
+  "topic": "alibi"
+ },
+ {
+  "person": "giese",
+  "text": "Hat Ihnen bei der Reparatur des Stroms einer geholfen?",
+  "topic": "alibi"
+ },
+ {
+  "person": "giese",
+  "text": "War während der Dunkelheit irgendein Lärm zu vernehmen?",
+  "topic": "seen_heard"
+ },
+ {
+  "person": "giese",
+  "text": "Kam ein Krach aus dem Büro des Chefs?",
+  "topic": "seen_heard"
+ },
+ {
+  "person": "giese",
+  "text": "Lief einer draußen am Flur vorbei?",
+  "topic": "gang"
+ },
+ {
+  "person": "giese",
+  "text": "Ist Ihnen ein Herr mit auffälliger Kleidung begegnet?",
+  "topic": "gang"
+ },
+ {
+  "person": "giese",
+  "text": "Hing der Gürtel noch am Kostüm des Königs?",
+  "topic": "fundus"
+ },
+ {
+  "person": "giese",
+  "text": "Wer hat die Requisiten zuletzt weggeräumt?",
+  "topic": "fundus"
+ },
+ {
+  "person": "giese",
+  "text": "Mochten Sie Ihren Chef?",
+  "topic": "victim"
+ },
+ {
+  "person": "giese",
+  "text": "Gab es Ärger zwischen Ihnen und dem Theaterleiter?",
+  "topic": "victim"
+ },
+ {
+  "person": "giese",
+  "text": "Wer war es Ihrer Meinung nach?",
+  "topic": "suspicion"
+ },
+ {
+  "person": "giese",
+  "text": "Auf wen tippen Sie als Mörder?",
+  "topic": "suspicion"
+ },
+ {
+  "person": "giese",
+  "text": "Wie alt ist dieses Theater eigentlich?",
+  "topic": "unknown"
+ },
+ {
+  "person": "brock",
+  "text": "An welchem Platz saßen Sie zur Tatzeit?",
+  "topic": "alibi"
+ },
+ {
+  "person": "brock",
+  "text": "Wie lange dauerte die Bestellung am Apparat?",
+  "topic": "alibi"
+ },
+ {
+  "person": "brock",
+  "text": "Bemerkten Sie irgendetwas Merkwürdiges?",
+  "topic": "seen_heard"
+ },
+ {
+  "person": "brock",
+  "text": "Lebte Ihr Chef noch, als Sie oben klingelten?",
+  "topic": "seen_heard"
+ },
+ {
+  "person": "brock",
+  "text": "Sagt Ihnen der Verfasser dieses vergilbten Heftes etwas?",
+  "topic": "autor"
+ },
+ {
+  "person": "brock",
+  "text": "Wer wohnte früher neben dem Dichter?",
+  "topic": "autor"
+ },
+ {
+  "person": "brock",
+  "text": "Ist die Abrechnung der Einnahmen in Ordnung?",
+  "topic": "kasse"
+ },
+ {
+  "person": "brock",
+  "text": "Haben Sie sich etwas aus der Kassette genommen?",
+  "topic": "kasse"
+ },
+ {
+  "person": "brock",
+  "text": "Mochten Sie Ihren Chef?",
+  "topic": "victim"
+ },
+ {
+  "person": "brock",
+  "text": "Behandelte der Tote Sie gerecht?",
+  "topic": "victim"
+ },
+ {
+  "person": "brock",
+  "text": "Wer war es Ihrer Meinung nach?",
+  "topic": "suspicion"
+ },
+ {
+  "person": "brock",
+  "text": "Auf wen tippen Sie als Mörder?",
+  "topic": "suspicion"
+ },
+ {
+  "person": "brock",
+  "text": "Was kostet ein Platz im zweiten Rang?",
+  "topic": "unknown"
+ },
+ {
+  "person": "petzold",
+  "text": "Was steht in Ihren Notizen zu den Alibis?",
+  "topic": "aussagen"
+ },
+ {
+  "person": "petzold",
+  "text": "Welche Angaben machten die Anwesenden zu ihrem Aufenthalt?",
+  "topic": "aussagen"
+ },
+ {
+  "person": "petzold",
+  "text": "Um welche Uhrzeit trat der Tod ein?",
+  "topic": "leiche"
+ },
+ {
+  "person": "petzold",
+  "text": "Welche Spuren fanden sich an der Kehle?",
+  "topic": "leiche"
+ },
+ {
+  "person": "petzold",
+  "text": "Erkundigen Sie sich bei der Vermittlung nach der Verbindung ins Foyer.",
+  "topic": "anruf"
+ },
+ {
+  "person": "petzold",
+  "text": "Hat die Kassiererin tatsächlich so lange telefoniert?",
+  "topic": "anruf"
+ },
+ {
+  "person": "petzold",
+  "text": "Gab es Spuren eines Einbruchs?",
+  "topic": "haus"
+ },
+ {
+  "person": "petzold",
+  "text": "Brannte vorn im Eingang noch Strom?",
+  "topic": "haus"
+ },
+ {
+  "person": "petzold",
+  "text": "Haben Sie Familie, Wachtmeister?",
+  "topic": "unknown"
+ }
+]

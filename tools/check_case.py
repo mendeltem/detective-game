@@ -3,7 +3,7 @@
 
 Usage: python3 check_case.py case.json
 Exit code 0 = no errors (warnings allowed), 1 = errors.
-The rules are explained in ../references/case_format.md.
+The fairness rules are in ../SKILL.md, the file format in ../references/case_format.md.
 """
 import json
 import sys
@@ -150,6 +150,15 @@ def check(case):
                 err.append("suspect %s has no %s" % (s["person"], field))
         if s["person"] != sol.get("culprit") and ("cleared:" + s["person"]) not in answers:
             err.append("innocent suspect %s has no fact with answers = cleared:%s" % (s["person"], s["person"]))
+
+    flagged = sorted(p["id"] for p in people.values() if p.get("suspect"))
+    if flagged != sorted(suspect_ids):
+        err.append("people[].suspect (%s) and the suspects list (%s) do not name the same persons"
+                   % (", ".join(flagged), ", ".join(sorted(suspect_ids))))
+    object_ids = {s["object"] for c in clues for s in sources_of(c) if s.get("kind") == "object"}
+    for wc in case.get("world_constraints", []):
+        if wc.get("type") == "on_path" and wc.get("object") not in object_ids:
+            err.append("world constraint on_path: %s is not the object id of any clue" % wc.get("object"))
 
     # ---- 4. timeline
     tl = case.get("timeline", [])

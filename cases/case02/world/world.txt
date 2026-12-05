@@ -1,0 +1,37 @@
+###################################
+#...o.....#...........#...........#
+#........d#d.........d#d.........d#
+#o...P....#.....P.....#...........#
+#...@.....+...........+...........#
+#.........#...........#...........#
+#...d.....#...........#...........#
+########################=#####+####
+  #.....o..##...o....#....#.....o.#
+  #........##.......d#...d#.......#
+  #o..P....##o.......#o...#o..P...#
+  #........##........#....#......o#
+  #........##........#....#.......#
+  #.......d##......d.#....#.d.....#
+#######+#########+######+#####+####
+#d................................#
+#................P................#
+#........................o........#
+############################+######
+                      #.o.....o...#
+                      #..........o#
+                      #o..........#
+                      #...........#
+                      #..........o#
+                      #.d..d...o..#
+                      #############
+
+# wall  . floor  , outside  + door  = window  o clue object  d decoration  P person  @ start
+Foyer mit Kasse: Henni Brock (5,3); Bestellblock (1,3); Fernsprecher (4,1); Plakat der Uraufführung (9,2) [decor]; Garderobenständer (4,6) [decor]
+Zuschauerraum: Ludwig Kessel (16,3); Parkettreihen (11,2) [decor]; Regiepult (21,2) [decor]
+Bühne:         Kulissenwand (23,2) [decor]; Schreibpult der Bühnenfigur (33,2) [decor]
+Garderobe:     Clara Voss (6,10); Probenkleid (3,10); Seidenschal (8,8); Schminktisch (10,13) [decor]
+Fundus:        Königsmantel (13,10); Bühnendolch (16,8); Kostümständer (20,9) [decor]; Kiste mit Perücken (19,13) [decor]
+Souffleurkasten und Unterbühne: Soufflierbuch (22,10); Hocker (25,9) [decor]
+Hinterbühne:   Paul Giese (30,10); Probenbuch (27,10); Schalttafel (32,8); Sicherungskasten (33,11); Seilzüge (28,13) [decor]
+Gang:          Wachtmeister Petzold (17,16); Löschsandeimer (25,17); Probenplan am Brett (1,15) [decor]
+Direktionszimmer: Kerze auf dem Schreibtisch (23,21); Schreibtischschublade (24,19); Schreibmaschine (30,19); Aktenschrank (33,20); Briefablage (33,23); Notizblock (31,24); Bücherschrank (27,24) [decor]; Ledersessel (24,24) [decor]

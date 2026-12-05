@@ -1,0 +1,22 @@
+{
+  "case": "case02",
+  "note": "Rects are [x, y, width, height] of FLOOR tiles. 1 tile between two areas for the wall.",
+  "areas": [
+    {"id": "foyer", "kind": "room", "rect": [1, 1, 9, 6]},
+    {"id": "hall", "kind": "room", "rect": [11, 1, 11, 6]},
+    {"id": "stage", "kind": "room", "rect": [23, 1, 11, 6]},
+    {"id": "dressing", "kind": "room", "rect": [3, 8, 8, 6]},
+    {"id": "props", "kind": "room", "rect": [13, 8, 8, 6]},
+    {"id": "promptbox", "kind": "room", "rect": [22, 8, 4, 6]},
+    {"id": "backstage", "kind": "room", "rect": [27, 8, 7, 6]},
+    {"id": "corridor", "kind": "room", "rect": [1, 15, 33, 3]},
+    {"id": "office", "kind": "room", "rect": [23, 19, 11, 6]}
+  ],
+  "doors": [
+    ["foyer", "hall"], ["hall", "stage"], ["stage", "backstage"], ["backstage", "corridor"],
+    ["promptbox", "corridor"], ["props", "corridor"], ["dressing", "corridor"], ["corridor", "office"]
+  ],
+  "windows": [["promptbox", "stage"]],
+  "pins": {"loescheimer": [25, 17]},
+  "start": "foyer"
+}

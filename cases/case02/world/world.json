@@ -1,0 +1,492 @@
+{
+ "case": "case02",
+ "w": 35,
+ "h": 26,
+ "tiles": [
+  "###################################",
+  "#.........#...........#...........#",
+  "#.........#...........#...........#",
+  "#.........#...........#...........#",
+  "#.........+...........+...........#",
+  "#.........#...........#...........#",
+  "#.........#...........#...........#",
+  "########################=#####+####",
+  "  #........##........#....#.......#",
+  "  #........##........#....#.......#",
+  "  #........##........#....#.......#",
+  "  #........##........#....#.......#",
+  "  #........##........#....#.......#",
+  "  #........##........#....#.......#",
+  "#######+#########+######+#####+####",
+  "#.................................#",
+  "#.................................#",
+  "#.................................#",
+  "############################+######",
+  "                      #...........#",
+  "                      #...........#",
+  "                      #...........#",
+  "                      #...........#",
+  "                      #...........#",
+  "                      #...........#",
+  "                      #############"
+ ],
+ "legend": {
+  "#": "wall",
+  ".": "floor",
+  ",": "ground outside",
+  "+": "door",
+  "=": "window",
+  " ": "nothing"
+ },
+ "areas": [
+  {
+   "id": "foyer",
+   "name": "Foyer mit Kasse",
+   "kind": "room",
+   "rect": [
+    1,
+    1,
+    9,
+    6
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Zuschauerraum",
+   "kind": "room",
+   "rect": [
+    11,
+    1,
+    11,
+    6
+   ]
+  },
+  {
+   "id": "stage",
+   "name": "Bühne",
+   "kind": "room",
+   "rect": [
+    23,
+    1,
+    11,
+    6
+   ]
+  },
+  {
+   "id": "dressing",
+   "name": "Garderobe",
+   "kind": "room",
+   "rect": [
+    3,
+    8,
+    8,
+    6
+   ]
+  },
+  {
+   "id": "props",
+   "name": "Fundus",
+   "kind": "room",
+   "rect": [
+    13,
+    8,
+    8,
+    6
+   ]
+  },
+  {
+   "id": "promptbox",
+   "name": "Souffleurkasten und Unterbühne",
+   "kind": "room",
+   "rect": [
+    22,
+    8,
+    4,
+    6
+   ]
+  },
+  {
+   "id": "backstage",
+   "name": "Hinterbühne",
+   "kind": "room",
+   "rect": [
+    27,
+    8,
+    7,
+    6
+   ]
+  },
+  {
+   "id": "corridor",
+   "name": "Gang",
+   "kind": "room",
+   "rect": [
+    1,
+    15,
+    33,
+    3
+   ]
+  },
+  {
+   "id": "office",
+   "name": "Direktionszimmer",
+   "kind": "room",
+   "rect": [
+    23,
+    19,
+    11,
+    6
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "a": "foyer",
+   "b": "hall",
+   "x": 10,
+   "y": 4
+  },
+  {
+   "a": "hall",
+   "b": "stage",
+   "x": 22,
+   "y": 4
+  },
+  {
+   "a": "stage",
+   "b": "backstage",
+   "x": 30,
+   "y": 7
+  },
+  {
+   "a": "backstage",
+   "b": "corridor",
+   "x": 30,
+   "y": 14
+  },
+  {
+   "a": "promptbox",
+   "b": "corridor",
+   "x": 24,
+   "y": 14
+  },
+  {
+   "a": "props",
+   "b": "corridor",
+   "x": 17,
+   "y": 14
+  },
+  {
+   "a": "dressing",
+   "b": "corridor",
+   "x": 7,
+   "y": 14
+  },
+  {
+   "a": "corridor",
+   "b": "office",
+   "x": 28,
+   "y": 18
+  }
+ ],
+ "windows": [
+  {
+   "a": "promptbox",
+   "b": "stage",
+   "x": 24,
+   "y": 7
+  }
+ ],
+ "objects": [
+  {
+   "id": "kerze",
+   "name": "Kerze auf dem Schreibtisch",
+   "area": "office",
+   "clue": "c_candle",
+   "x": 23,
+   "y": 21
+  },
+  {
+   "id": "schublade",
+   "name": "Schreibtischschublade",
+   "area": "office",
+   "clue": "c_manuscript",
+   "x": 24,
+   "y": 19
+  },
+  {
+   "id": "schreibmaschine",
+   "name": "Schreibmaschine",
+   "area": "office",
+   "clue": "c_draft",
+   "x": 30,
+   "y": 19
+  },
+  {
+   "id": "aktenschrank",
+   "name": "Aktenschrank",
+   "area": "office",
+   "clue": "c_matches",
+   "x": 33,
+   "y": 20
+  },
+  {
+   "id": "ablage",
+   "name": "Briefablage",
+   "area": "office",
+   "clue": "c_papers",
+   "x": 33,
+   "y": 23
+  },
+  {
+   "id": "notizblock",
+   "name": "Notizblock",
+   "area": "office",
+   "clue": "c_cashnote",
+   "x": 31,
+   "y": 24
+  },
+  {
+   "id": "koenigsmantel",
+   "name": "Königsmantel",
+   "area": "props",
+   "clue": "c_mantle",
+   "x": 13,
+   "y": 10
+  },
+  {
+   "id": "buehnendolch",
+   "name": "Bühnendolch",
+   "area": "props",
+   "clue": "c_dagger",
+   "x": 16,
+   "y": 8
+  },
+  {
+   "id": "loescheimer",
+   "name": "Löschsandeimer",
+   "area": "corridor",
+   "clue": "c_cord",
+   "x": 25,
+   "y": 17
+  },
+  {
+   "id": "soufflierbuch",
+   "name": "Soufflierbuch",
+   "area": "promptbox",
+   "clue": "c_promptbook",
+   "x": 22,
+   "y": 10
+  },
+  {
+   "id": "probenbuch",
+   "name": "Probenbuch",
+   "area": "backstage",
+   "clue": "c_log",
+   "x": 27,
+   "y": 10
+  },
+  {
+   "id": "flachmann",
+   "name": "Schalttafel",
+   "area": "backstage",
+   "clue": "c_flask",
+   "x": 32,
+   "y": 8
+  },
+  {
+   "id": "sicherungskasten",
+   "name": "Sicherungskasten",
+   "area": "backstage",
+   "clue": "c_fuse",
+   "x": 33,
+   "y": 11
+  },
+  {
+   "id": "probenkleid",
+   "name": "Probenkleid",
+   "area": "dressing",
+   "clue": "c_dress",
+   "x": 3,
+   "y": 10
+  },
+  {
+   "id": "seidenschal",
+   "name": "Seidenschal",
+   "area": "dressing",
+   "clue": "c_scarf",
+   "x": 8,
+   "y": 8
+  },
+  {
+   "id": "bestellblock",
+   "name": "Bestellblock",
+   "area": "foyer",
+   "clue": "c_phone_note",
+   "x": 1,
+   "y": 3
+  },
+  {
+   "id": "fernsprecher",
+   "name": "Fernsprecher",
+   "area": "foyer",
+   "clue": "c_phone",
+   "x": 4,
+   "y": 1
+  },
+  {
+   "id": "decor_1",
+   "name": "Bücherschrank",
+   "area": "office",
+   "clue": null,
+   "x": 27,
+   "y": 24
+  },
+  {
+   "id": "decor_2",
+   "name": "Ledersessel",
+   "area": "office",
+   "clue": null,
+   "x": 24,
+   "y": 24
+  },
+  {
+   "id": "decor_3",
+   "name": "Plakat der Uraufführung",
+   "area": "foyer",
+   "clue": null,
+   "x": 9,
+   "y": 2
+  },
+  {
+   "id": "decor_4",
+   "name": "Garderobenständer",
+   "area": "foyer",
+   "clue": null,
+   "x": 4,
+   "y": 6
+  },
+  {
+   "id": "decor_5",
+   "name": "Parkettreihen",
+   "area": "hall",
+   "clue": null,
+   "x": 11,
+   "y": 2
+  },
+  {
+   "id": "decor_6",
+   "name": "Regiepult",
+   "area": "hall",
+   "clue": null,
+   "x": 21,
+   "y": 2
+  },
+  {
+   "id": "decor_7",
+   "name": "Kulissenwand",
+   "area": "stage",
+   "clue": null,
+   "x": 23,
+   "y": 2
+  },
+  {
+   "id": "decor_8",
+   "name": "Schreibpult der Bühnenfigur",
+   "area": "stage",
+   "clue": null,
+   "x": 33,
+   "y": 2
+  },
+  {
+   "id": "decor_9",
+   "name": "Seilzüge",
+   "area": "backstage",
+   "clue": null,
+   "x": 28,
+   "y": 13
+  },
+  {
+   "id": "decor_10",
+   "name": "Kostümständer",
+   "area": "props",
+   "clue": null,
+   "x": 20,
+   "y": 9
+  },
+  {
+   "id": "decor_11",
+   "name": "Kiste mit Perücken",
+   "area": "props",
+   "clue": null,
+   "x": 19,
+   "y": 13
+  },
+  {
+   "id": "decor_12",
+   "name": "Schminktisch",
+   "area": "dressing",
+   "clue": null,
+   "x": 10,
+   "y": 13
+  },
+  {
+   "id": "decor_13",
+   "name": "Probenplan am Brett",
+   "area": "corridor",
+   "clue": null,
+   "x": 1,
+   "y": 15
+  },
+  {
+   "id": "decor_14",
+   "name": "Hocker",
+   "area": "promptbox",
+   "clue": null,
+   "x": 25,
+   "y": 9
+  }
+ ],
+ "people": [
+  {
+   "id": "kessel",
+   "name": "Ludwig Kessel",
+   "area": "hall",
+   "x": 16,
+   "y": 3
+  },
+  {
+   "id": "voss",
+   "name": "Clara Voss",
+   "area": "dressing",
+   "x": 6,
+   "y": 10
+  },
+  {
+   "id": "giese",
+   "name": "Paul Giese",
+   "area": "backstage",
+   "x": 30,
+   "y": 10
+  },
+  {
+   "id": "brock",
+   "name": "Henni Brock",
+   "area": "foyer",
+   "x": 5,
+   "y": 3
+  },
+  {
+   "id": "petzold",
+   "name": "Wachtmeister Petzold",
+   "area": "corridor",
+   "x": 17,
+   "y": 16
+  }
+ ],
+ "start": {
+  "x": 4,
+  "y": 4,
+  "area": "foyer"
+ }
+}

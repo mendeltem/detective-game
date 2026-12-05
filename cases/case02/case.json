@@ -1,0 +1,1634 @@
+{
+ "format": 1,
+ "id": "case02",
+ "title": "Der gestrichene Monolog",
+ "language": "de",
+ "difficulty": "easy",
+ "setting": "Kammerspiele am Mühlgraben, ein kleines Stadttheater, März 1926",
+ "intro": "Kammerspiele am Mühlgraben, März 1926, am Morgen vor der Uraufführung. Theaterdirektor Arthur Wendland wurde gestern Abend um halb zehn erdrosselt in seinem Direktionszimmer gefunden, während nebenan noch geprobt wurde. Wachtmeister Petzold hat das Haus über Nacht verschlossen gehalten. Vier Menschen waren am Abend im Theater. Finden Sie heraus, wer es war, womit und warum.",
+ "crime": {
+  "victim": "wendland",
+  "place": "office",
+  "time": "20:40"
+ },
+ "solution": {
+  "culprit": "kessel",
+  "weapon": "gold_cord",
+  "motive": "plagiarism",
+  "story": "Ludwig Kessel hat sein Stück vom verstorbenen Emil Thoma abgeschrieben; Wendland hatte Thomas Handschrift gefunden und wollte die Uraufführung absagen. Um 20:32 verließ Kessel den Souffleurkasten durch die Unterbühne, nahm im Fundus die Goldkordel des Königsmantels und ging ins Direktionszimmer, wo er Wendland um 20:40 erdrosselte, zwei Minuten nachdem im Bühnenhaus die Sicherung durchgebrannt war. Er suchte im Dunkeln vergeblich nach der Handschrift, vergrub die Kordel im Löschsand und saß erst um 20:55 wieder im Kasten; darum weiß er nicht, dass der Briefmonolog an diesem Abend gestrichen wurde."
+ },
+ "options": {
+  "weapons": [
+   {
+    "id": "gold_cord",
+    "name": "Goldkordel des Königsmantels"
+   },
+   {
+    "id": "prop_dagger",
+    "name": "Bühnendolch"
+   },
+   {
+    "id": "silk_scarf",
+    "name": "Seidenschal"
+   },
+   {
+    "id": "phone_cord",
+    "name": "Schnur des Fernsprechers"
+   }
+  ],
+  "motives": [
+   {
+    "id": "plagiarism",
+    "name": "Ein abgeschriebenes Stück, das auffliegen sollte"
+   },
+   {
+    "id": "recast",
+    "name": "Eine Hauptrolle, die neu besetzt werden sollte"
+   },
+   {
+    "id": "till",
+    "name": "Ein Fehlbetrag in der Abendkasse"
+   },
+   {
+    "id": "wages",
+    "name": "Drei Monate einbehaltener Lohn"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "wendland",
+   "name": "Arthur Wendland",
+   "role": "Theaterdirektor, das Opfer",
+   "suspect": false
+  },
+  {
+   "id": "kessel",
+   "name": "Ludwig Kessel",
+   "role": "Autor des Stücks, an diesem Abend Souffleur",
+   "suspect": true,
+   "at": "hall",
+   "voice": "gewählt, eitel, spricht gern in ganzen Sätzen"
+  },
+  {
+   "id": "voss",
+   "name": "Clara Voss",
+   "role": "Hauptdarstellerin",
+   "suspect": true,
+   "at": "dressing",
+   "voice": "lebhaft, spöttisch, schnell gekränkt"
+  },
+  {
+   "id": "giese",
+   "name": "Paul Giese",
+   "role": "Bühnenmeister und Beleuchter",
+   "suspect": true,
+   "at": "backstage",
+   "voice": "brummig, wortkarg, weicht aus"
+  },
+  {
+   "id": "brock",
+   "name": "Henni Brock",
+   "role": "Kassiererin",
+   "suspect": true,
+   "at": "foyer",
+   "voice": "flink, genau, etwas ängstlich"
+  },
+  {
+   "id": "petzold",
+   "name": "Wachtmeister Petzold",
+   "role": "Schutzmann, hilft Ihnen",
+   "suspect": false,
+   "at": "corridor",
+   "voice": "ruhig, gründlich, dienstlich"
+  }
+ ],
+ "places": [
+  {
+   "id": "foyer",
+   "name": "Foyer mit Kasse",
+   "on_map": true
+  },
+  {
+   "id": "hall",
+   "name": "Zuschauerraum",
+   "on_map": true
+  },
+  {
+   "id": "stage",
+   "name": "Bühne",
+   "on_map": true
+  },
+  {
+   "id": "promptbox",
+   "name": "Souffleurkasten und Unterbühne",
+   "on_map": true
+  },
+  {
+   "id": "backstage",
+   "name": "Hinterbühne",
+   "on_map": true
+  },
+  {
+   "id": "corridor",
+   "name": "Gang",
+   "on_map": true
+  },
+  {
+   "id": "props",
+   "name": "Fundus",
+   "on_map": true
+  },
+  {
+   "id": "dressing",
+   "name": "Garderobe",
+   "on_map": true
+  },
+  {
+   "id": "office",
+   "name": "Direktionszimmer",
+   "on_map": true
+  }
+ ],
+ "timeline": [
+  {
+   "who": "wendland",
+   "from": "20:00",
+   "to": "20:41",
+   "place": "office",
+   "what": "schreibt an die Presse; zündet um 20:38 eine Kerze an"
+  },
+  {
+   "who": "kessel",
+   "from": "20:00",
+   "to": "20:32",
+   "place": "promptbox",
+   "what": "souffliert den Anfang des zweiten Akts"
+  },
+  {
+   "who": "kessel",
+   "from": "20:32",
+   "to": "20:36",
+   "place": "props",
+   "what": "geht durch die Unterbühne und den Gang in den Fundus, nimmt die Goldkordel"
+  },
+  {
+   "who": "kessel",
+   "from": "20:36",
+   "to": "20:53",
+   "place": "office",
+   "what": "Streit, Mord um 20:40, sucht im Dunkeln nach der Handschrift"
+  },
+  {
+   "who": "kessel",
+   "from": "20:53",
+   "to": "20:55",
+   "place": "corridor",
+   "what": "vergräbt die Kordel im Löschsandeimer"
+  },
+  {
+   "who": "kessel",
+   "from": "20:55",
+   "to": "21:35",
+   "place": "promptbox",
+   "what": "sitzt wieder im Kasten"
+  },
+  {
+   "who": "voss",
+   "from": "20:00",
+   "to": "20:38",
+   "place": "stage",
+   "what": "probt den zweiten Akt"
+  },
+  {
+   "who": "voss",
+   "from": "20:38",
+   "to": "20:50",
+   "place": "backstage",
+   "what": "hält Giese am Sicherungskasten die Laterne"
+  },
+  {
+   "who": "voss",
+   "from": "20:50",
+   "to": "21:35",
+   "place": "stage",
+   "what": "probt weiter, lässt den Briefmonolog aus"
+  },
+  {
+   "who": "giese",
+   "from": "20:00",
+   "to": "21:35",
+   "place": "backstage",
+   "what": "Schalttafel; 20:38 bis 20:50 am Sicherungskasten"
+  },
+  {
+   "who": "brock",
+   "from": "20:00",
+   "to": "21:30",
+   "place": "foyer",
+   "what": "Kasse, Fernsprecher; Anruf von 20:36 bis 20:44"
+  },
+  {
+   "who": "brock",
+   "from": "21:30",
+   "to": "21:35",
+   "place": "office",
+   "what": "bringt die Kassette und findet den Toten"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f_time",
+   "text": "Der Mord geschah um 20:40 Uhr, kurz nachdem im Bühnenhaus das Licht ausgefallen war.",
+   "must": true,
+   "answers": "time"
+  },
+  {
+   "id": "f_weapon",
+   "text": "Die Tatwaffe ist die Goldkordel des Königsmantels aus dem Fundus.",
+   "must": true,
+   "answers": "weapon"
+  },
+  {
+   "id": "f_culprit",
+   "text": "Ludwig Kessel saß während des Lichtausfalls nicht im Souffleurkasten; sein Alibi ist falsch.",
+   "must": true,
+   "answers": "culprit"
+  },
+  {
+   "id": "f_motive",
+   "text": "Kessel hat sein Stück von Emil Thoma abgeschrieben, und Wendland wollte es öffentlich machen.",
+   "must": true,
+   "answers": "motive"
+  },
+  {
+   "id": "f_voss_cleared",
+   "text": "Clara Voss stand zur Tatzeit mit der Laterne auf der Hinterbühne.",
+   "must": false,
+   "answers": "cleared:voss"
+  },
+  {
+   "id": "f_giese_cleared",
+   "text": "Paul Giese arbeitete zur Tatzeit am Sicherungskasten auf der Hinterbühne.",
+   "must": false,
+   "answers": "cleared:giese"
+  },
+  {
+   "id": "f_brock_cleared",
+   "text": "Henni Brock sprach zur Tatzeit im Foyer am Fernsprecher.",
+   "must": false,
+   "answers": "cleared:brock"
+  }
+ ],
+ "clues": [
+  {
+   "id": "c_candle",
+   "type": "object",
+   "text": "Auf dem Schreibtisch liegt eine umgestoßene neue Kerze. Sie ist kaum eine Fingerbreite heruntergebrannt.",
+   "source": {
+    "kind": "object",
+    "place": "office",
+    "object": "kerze",
+    "name": "Kerze auf dem Schreibtisch"
+   },
+   "requires": [],
+   "supports": [
+    "f_time"
+   ]
+  },
+  {
+   "id": "c_manuscript",
+   "type": "object",
+   "text": "In der Schreibtischschublade liegt eine vergilbte Handschrift: 'Die Glocken von Sankt Veit, Schauspiel von Emil Thoma, 1919'. Der erste Akt gleicht Wort für Wort dem Stück, das morgen unter Kessels Namen uraufgeführt werden soll.",
+   "source": {
+    "kind": "object",
+    "place": "office",
+    "object": "schublade",
+    "name": "Schreibtischschublade"
+   },
+   "requires": [],
+   "supports": [
+    "f_motive"
+   ]
+  },
+  {
+   "id": "c_draft",
+   "type": "object",
+   "text": "In der Schreibmaschine steckt ein angefangener Brief an die Zeitung: 'Die Uraufführung wird abgesagt. Grund: Die Urheberschaft des Stückes ist'. Hier bricht der Text ab.",
+   "source": {
+    "kind": "object",
+    "place": "office",
+    "object": "schreibmaschine",
+    "name": "Schreibmaschine"
+   },
+   "requires": [],
+   "supports": [
+    "f_motive"
+   ]
+  },
+  {
+   "id": "c_matches",
+   "type": "object",
+   "text": "Vor dem Aktenschrank liegen elf abgebrannte Streichhölzer. Alle Schubladen des Schranks stehen offen, die Mappen sind durchwühlt.",
+   "source": {
+    "kind": "object",
+    "place": "office",
+    "object": "aktenschrank",
+    "name": "Aktenschrank"
+   },
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_papers",
+   "type": "object",
+   "text": "In der Ablage: ein Brief an eine Berliner Schauspielerin, der ihr die Rolle von Fräulein Voss anbietet, und die Lohnliste, auf der bei Paul Giese drei Monate lang 'einbehalten' steht.",
+   "source": {
+    "kind": "object",
+    "place": "office",
+    "object": "ablage",
+    "name": "Briefablage"
+   },
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_cashnote",
+   "type": "object",
+   "text": "Auf dem Notizblock steht in Wendlands Schrift: 'Abendkasse: 80 Mark fehlen. Mit H. B. sprechen!'",
+   "source": {
+    "kind": "object",
+    "place": "office",
+    "object": "notizblock",
+    "name": "Notizblock"
+   },
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_mantle",
+   "type": "object",
+   "text": "Der Königsmantel hängt auf seinem Bügel. Die Schlaufen für die Gürtelkordel sind leer, die goldene Kordel fehlt.",
+   "source": {
+    "kind": "object",
+    "place": "props",
+    "object": "koenigsmantel",
+    "name": "Königsmantel"
+   },
+   "requires": [],
+   "supports": [
+    "f_weapon"
+   ]
+  },
+  {
+   "id": "c_dagger",
+   "type": "object",
+   "text": "Der Bühnendolch liegt in seinem Kasten. Die Klinge ist aus Holz, stumpf und mit Silberpapier beklebt.",
+   "source": {
+    "kind": "object",
+    "place": "props",
+    "object": "buehnendolch",
+    "name": "Bühnendolch"
+   },
+   "requires": [],
+   "supports": [
+    "f_weapon"
+   ]
+  },
+  {
+   "id": "c_cord",
+   "type": "object",
+   "text": "Im Löschsand steckt, eine Handbreit tief vergraben, eine goldene gedrehte Kordel. Sie passt in die Schlaufen des Königsmantels.",
+   "source": {
+    "kind": "object",
+    "place": "corridor",
+    "object": "loescheimer",
+    "name": "Löschsandeimer"
+   },
+   "requires": [
+    [
+     "c_mantle",
+     "c_body"
+    ]
+   ],
+   "supports": [
+    "f_weapon"
+   ],
+   "before": "Ein Eimer mit Löschsand."
+  },
+  {
+   "id": "c_promptbook",
+   "type": "object",
+   "text": "Das Soufflierbuch liegt aufgeschlagen bei Seite 38, dem Anfang des zweiten Akts. Daneben steht ein volles Glas Tee, kalt und unberührt.",
+   "source": {
+    "kind": "object",
+    "place": "promptbox",
+    "object": "soufflierbuch",
+    "name": "Soufflierbuch"
+   },
+   "requires": [],
+   "supports": [
+    "f_culprit"
+   ]
+  },
+  {
+   "id": "c_log",
+   "type": "object",
+   "text": "Im Probenbuch steht für gestern in Gieses Schrift: '20:38 Sicherung durch, Bühnenhaus und Direktion dunkel. 20:50 Licht wieder da. Briefmonolog gestrichen, weiter ab Auftritt des Dieners.'",
+   "source": {
+    "kind": "object",
+    "place": "backstage",
+    "object": "probenbuch",
+    "name": "Probenbuch"
+   },
+   "requires": [],
+   "supports": [
+    "f_time"
+   ]
+  },
+  {
+   "id": "c_flask",
+   "type": "object",
+   "text": "Hinter der Schalttafel klemmt ein Flachmann. Er ist halb leer und riecht nach Korn.",
+   "source": {
+    "kind": "object",
+    "place": "backstage",
+    "object": "flachmann",
+    "name": "Schalttafel"
+   },
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_fuse",
+   "type": "object",
+   "text": "Im Sicherungskasten sitzt eine neue Sicherung. Die durchgebrannte liegt darunter auf dem Boden, daneben Tropfen von Lampenpetroleum.",
+   "source": {
+    "kind": "object",
+    "place": "backstage",
+    "object": "sicherungskasten",
+    "name": "Sicherungskasten"
+   },
+   "requires": [],
+   "supports": [
+    "f_giese_cleared"
+   ]
+  },
+  {
+   "id": "c_dress",
+   "type": "object",
+   "text": "Am rechten Ärmel des Probenkleids von Fräulein Voss ist ein Rußfleck. Der Stoff riecht nach Lampenpetroleum.",
+   "source": {
+    "kind": "object",
+    "place": "dressing",
+    "object": "probenkleid",
+    "name": "Probenkleid"
+   },
+   "requires": [],
+   "supports": [
+    "f_voss_cleared"
+   ]
+  },
+  {
+   "id": "c_scarf",
+   "type": "object",
+   "text": "Der Seidenschal von Fräulein Voss liegt glatt gefaltet in der Schublade. Er ist dünn und ohne jede Knitterfalte.",
+   "source": {
+    "kind": "object",
+    "place": "dressing",
+    "object": "seidenschal",
+    "name": "Seidenschal"
+   },
+   "requires": [],
+   "supports": [
+    "f_weapon"
+   ]
+  },
+  {
+   "id": "c_phone_note",
+   "type": "object",
+   "text": "Auf dem Bestellblock der Kasse steht: '20:36 Anruf Frau Kommerzienrat Lindner, 4 Karten Uraufführung, 1. Reihe'. Die Schrift ist die von Fräulein Brock.",
+   "source": {
+    "kind": "object",
+    "place": "foyer",
+    "object": "bestellblock",
+    "name": "Bestellblock"
+   },
+   "requires": [],
+   "supports": [
+    "f_brock_cleared"
+   ]
+  },
+  {
+   "id": "c_phone",
+   "type": "object",
+   "text": "Der Fernsprecher hängt an der Wand neben der Kasse. Die Schnur ist kurz, unversehrt und fest verschraubt.",
+   "source": {
+    "kind": "object",
+    "place": "foyer",
+    "object": "fernsprecher",
+    "name": "Fernsprecher"
+   },
+   "requires": [],
+   "supports": [
+    "f_weapon"
+   ]
+  },
+  {
+   "id": "c_kessel_alibi",
+   "type": "statement",
+   "text": "Kessel gibt an: von 20:00 bis zum Ende der Probe um 21:15 ohne Unterbrechung im Souffleurkasten.",
+   "source": [
+    {
+     "kind": "statement",
+     "person": "kessel",
+     "topic": "alibi"
+    },
+    {
+     "kind": "statement",
+     "person": "petzold",
+     "topic": "aussagen"
+    }
+   ],
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_kessel_monolog",
+   "type": "statement",
+   "text": "Kessel sagt, nach dem Lichtausfall habe Fräulein Voss den Briefmonolog gesprochen, und er habe ihr dabei zweimal eingeholfen.",
+   "source": {
+    "kind": "statement",
+    "person": "kessel",
+    "topic": "probe"
+   },
+   "requires": [
+    "c_kessel_alibi"
+   ],
+   "supports": []
+  },
+  {
+   "id": "c_kessel_ms",
+   "type": "statement",
+   "text": "Kessel räumt ein, dass Thoma ihm 'ein wenig geholfen' habe, und dass Wendland die Handschrift seit einer Woche kannte.",
+   "source": {
+    "kind": "present",
+    "person": "kessel",
+    "clue": "c_manuscript"
+   },
+   "requires": [
+    "c_manuscript"
+   ],
+   "supports": [
+    "f_motive"
+   ]
+  },
+  {
+   "id": "c_voss_alibi",
+   "type": "statement",
+   "text": "Fräulein Voss gibt an: den ganzen Abend auf der Bühne, auch während des Lichtausfalls.",
+   "source": [
+    {
+     "kind": "statement",
+     "person": "voss",
+     "topic": "alibi"
+    },
+    {
+     "kind": "statement",
+     "person": "petzold",
+     "topic": "aussagen"
+    }
+   ],
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_voss_skipped",
+   "type": "statement",
+   "text": "Laut Fräulein Voss wurde der Briefmonolog gestern gar nicht gesprochen. Als das Licht wieder da war, machte sie beim Auftritt des Dieners weiter.",
+   "source": {
+    "kind": "statement",
+    "person": "voss",
+    "topic": "probe"
+   },
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_called",
+   "type": "statement",
+   "text": "Als das Licht ausging, rief Fräulein Voss zweimal in den Souffleurkasten hinunter nach Streichhölzern. Niemand antwortete.",
+   "source": {
+    "kind": "statement",
+    "person": "voss",
+    "topic": "seen_heard"
+   },
+   "requires": [
+    "c_kessel_alibi"
+   ],
+   "supports": [
+    "f_culprit"
+   ]
+  },
+  {
+   "id": "c_quarrel",
+   "type": "statement",
+   "text": "Am Nachmittag hörte Fräulein Voss Wendland zu Kessel sagen: 'Morgen früh weiß es die Zeitung.'",
+   "source": {
+    "kind": "statement",
+    "person": "voss",
+    "topic": "victim"
+   },
+   "requires": [],
+   "supports": [
+    "f_motive"
+   ]
+  },
+  {
+   "id": "c_voss_knew",
+   "type": "statement",
+   "text": "Fräulein Voss gibt zu, den Brief an die Berliner Schauspielerin schon am Nachmittag gelesen zu haben.",
+   "source": {
+    "kind": "present",
+    "person": "voss",
+    "clue": "c_papers"
+   },
+   "requires": [
+    "c_papers"
+   ],
+   "supports": []
+  },
+  {
+   "id": "c_voss_confirms",
+   "type": "statement",
+   "text": "Fräulein Voss bestätigt: von 20:38 bis 20:50 hielt sie Giese auf der Hinterbühne die Laterne.",
+   "source": {
+    "kind": "present",
+    "person": "voss",
+    "clue": "c_giese_admits"
+   },
+   "requires": [
+    "c_giese_admits"
+   ],
+   "supports": [
+    "f_voss_cleared",
+    "f_giese_cleared"
+   ]
+  },
+  {
+   "id": "c_giese_alibi",
+   "type": "statement",
+   "text": "Giese gibt an: den ganzen Abend an der Schalttafel auf der Hinterbühne; die Sicherung habe er allein gewechselt.",
+   "source": [
+    {
+     "kind": "statement",
+     "person": "giese",
+     "topic": "alibi"
+    },
+    {
+     "kind": "statement",
+     "person": "petzold",
+     "topic": "aussagen"
+    }
+   ],
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_fall",
+   "type": "statement",
+   "text": "Etwa zwei Minuten nachdem die Sicherung durchgebrannt war, hörte Giese aus Richtung der Direktion ein Poltern, wie von einem umgestürzten Stuhl.",
+   "source": {
+    "kind": "statement",
+    "person": "giese",
+    "topic": "seen_heard"
+   },
+   "requires": [],
+   "supports": [
+    "f_time"
+   ]
+  },
+  {
+   "id": "c_giese_saw",
+   "type": "statement",
+   "text": "Kurz nach halb neun sah Giese durch die offene Tür einen Mann in heller Weste durch den Gang zum Fundus gehen. Eine helle Weste trug an dem Abend nur Kessel.",
+   "source": {
+    "kind": "statement",
+    "person": "giese",
+    "topic": "gang"
+   },
+   "requires": [
+    "c_kessel_alibi"
+   ],
+   "supports": [
+    "f_culprit"
+   ]
+  },
+  {
+   "id": "c_robe_whole",
+   "type": "statement",
+   "text": "Um acht Uhr hängte Giese den Königsmantel in den Fundus zurück. Die Goldkordel war da noch eingezogen.",
+   "source": {
+    "kind": "statement",
+    "person": "giese",
+    "topic": "fundus"
+   },
+   "requires": [],
+   "supports": [
+    "f_weapon"
+   ]
+  },
+  {
+   "id": "c_giese_admits",
+   "type": "statement",
+   "text": "Giese gibt zu, getrunken zu haben. Seine Hände zitterten, darum hielt ihm Fräulein Voss von 20:38 bis 20:50 am Sicherungskasten die Laterne.",
+   "source": {
+    "kind": "present",
+    "person": "giese",
+    "clue": "c_flask"
+   },
+   "requires": [
+    "c_flask"
+   ],
+   "supports": [
+    "f_voss_cleared",
+    "f_giese_cleared"
+   ]
+  },
+  {
+   "id": "c_giese_wages",
+   "type": "statement",
+   "text": "Giese bestätigt, dass Wendland ihm seit drei Monaten den Lohn einbehielt, wegen Trunkenheit im Dienst.",
+   "source": {
+    "kind": "present",
+    "person": "giese",
+    "clue": "c_papers"
+   },
+   "requires": [
+    "c_papers"
+   ],
+   "supports": []
+  },
+  {
+   "id": "c_brock_alibi",
+   "type": "statement",
+   "text": "Fräulein Brock gibt an: den ganzen Abend im Foyer an der Kasse, von 20:36 bis 20:44 am Fernsprecher.",
+   "source": [
+    {
+     "kind": "statement",
+     "person": "brock",
+     "topic": "alibi"
+    },
+    {
+     "kind": "statement",
+     "person": "petzold",
+     "topic": "aussagen"
+    }
+   ],
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_house_call",
+   "type": "statement",
+   "text": "Um 20:37 klingelte Fräulein Brock für die Anruferin über das Haustelefon in der Direktion an. Wendland sagte: 'Jetzt nicht, ich habe Besuch', und legte auf.",
+   "source": {
+    "kind": "statement",
+    "person": "brock",
+    "topic": "seen_heard"
+   },
+   "requires": [],
+   "supports": [
+    "f_time"
+   ]
+  },
+  {
+   "id": "c_thoma",
+   "type": "statement",
+   "text": "Fräulein Brock weiß: Emil Thoma war Kessels Zimmernachbar und starb 1920. Kessel räumte damals sein Zimmer aus.",
+   "source": {
+    "kind": "statement",
+    "person": "brock",
+    "topic": "autor"
+   },
+   "requires": [
+    "c_manuscript"
+   ],
+   "supports": [
+    "f_motive"
+   ]
+  },
+  {
+   "id": "c_brock_admits",
+   "type": "statement",
+   "text": "Fräulein Brock gibt zu, 80 Mark aus der Abendkasse geliehen zu haben. Wendland wollte sie heute zur Rede stellen.",
+   "source": {
+    "kind": "present",
+    "person": "brock",
+    "clue": "c_cashnote"
+   },
+   "requires": [
+    "c_cashnote"
+   ],
+   "supports": []
+  },
+  {
+   "id": "c_body",
+   "type": "statement",
+   "text": "Laut Polizeiarzt wurde Wendland zwischen halb neun und neun erdrosselt. Am Hals ist der Abdruck einer dicken gedrehten Schnur, im Kragen hängen goldene Fäden.",
+   "source": {
+    "kind": "statement",
+    "person": "petzold",
+    "topic": "leiche"
+   },
+   "requires": [],
+   "supports": [
+    "f_time",
+    "f_weapon"
+   ]
+  },
+  {
+   "id": "c_phone_check",
+   "type": "check",
+   "text": "Petzold hat beim Fernsprechamt nachgefragt: Das Gespräch zwischen dem Anschluss Lindner und dem Foyer dauerte von 20:36 bis 20:44.",
+   "source": {
+    "kind": "statement",
+    "person": "petzold",
+    "topic": "anruf"
+   },
+   "requires": [
+    [
+     "c_brock_alibi",
+     "c_phone_note"
+    ]
+   ],
+   "supports": [
+    "f_brock_cleared"
+   ]
+  },
+  {
+   "id": "c_contra",
+   "type": "contradiction",
+   "text": "Kessel will Fräulein Voss nach dem Lichtausfall im Briefmonolog eingeholfen haben. Der Briefmonolog wurde an diesem Abend gestrichen.",
+   "source": {
+    "kind": "deduction"
+   },
+   "requires": [
+    "c_kessel_monolog",
+    [
+     "c_log",
+     "c_voss_skipped"
+    ]
+   ],
+   "supports": [
+    "f_culprit"
+   ]
+  }
+ ],
+ "suspects": [
+  {
+   "person": "kessel",
+   "motive": "Sein Stück stammt von Emil Thoma; Wendland hatte die Handschrift und wollte die Uraufführung absagen.",
+   "alibi_claim": "Im Souffleurkasten, 20:00 bis 21:15, ohne Unterbrechung.",
+   "lie": "Er war von 20:32 bis 20:55 nicht im Kasten; er verschweigt Thomas Handschrift."
+  },
+  {
+   "person": "voss",
+   "motive": "Wendland wollte ihre Rolle mit einer Berliner Schauspielerin neu besetzen.",
+   "alibi_claim": "Den ganzen Abend auf der Bühne.",
+   "lie": "Während des Lichtausfalls stand sie auf der Hinterbühne und hielt Giese die Laterne; sie hat ihm versprochen zu schweigen."
+  },
+  {
+   "person": "giese",
+   "motive": "Wendland behielt ihm seit drei Monaten den Lohn ein.",
+   "alibi_claim": "Den ganzen Abend an der Schalttafel, die Sicherung allein gewechselt.",
+   "lie": "Er hatte getrunken und brauchte Fräulein Voss für die Laterne."
+  },
+  {
+   "person": "brock",
+   "motive": "In der Abendkasse fehlen 80 Mark, und Wendland hatte es bemerkt.",
+   "alibi_claim": "Im Foyer an der Kasse, 20:36 bis 20:44 am Fernsprecher.",
+   "lie": "Sie behauptet, die Kasse stimme."
+  }
+ ],
+ "decor": [
+  {
+   "place": "office",
+   "name": "Bücherschrank"
+  },
+  {
+   "place": "office",
+   "name": "Ledersessel"
+  },
+  {
+   "place": "foyer",
+   "name": "Plakat der Uraufführung"
+  },
+  {
+   "place": "foyer",
+   "name": "Garderobenständer"
+  },
+  {
+   "place": "hall",
+   "name": "Parkettreihen"
+  },
+  {
+   "place": "hall",
+   "name": "Regiepult"
+  },
+  {
+   "place": "stage",
+   "name": "Kulissenwand"
+  },
+  {
+   "place": "stage",
+   "name": "Schreibpult der Bühnenfigur"
+  },
+  {
+   "place": "backstage",
+   "name": "Seilzüge"
+  },
+  {
+   "place": "props",
+   "name": "Kostümständer"
+  },
+  {
+   "place": "props",
+   "name": "Kiste mit Perücken"
+  },
+  {
+   "place": "dressing",
+   "name": "Schminktisch"
+  },
+  {
+   "place": "corridor",
+   "name": "Probenplan am Brett"
+  },
+  {
+   "place": "promptbox",
+   "name": "Hocker"
+  }
+ ],
+ "world_constraints": [
+  {
+   "type": "sees",
+   "from": "promptbox",
+   "to": "stage",
+   "why": "Der Souffleur sieht und hört aus dem Kasten die Bühne; Fräulein Voss ruft in den Kasten hinunter."
+  },
+  {
+   "type": "sees",
+   "from": "backstage",
+   "to": "corridor",
+   "why": "Giese sieht durch die offene Tür den Mann in heller Weste im Gang."
+  },
+  {
+   "type": "path_avoids",
+   "from": "promptbox",
+   "to": "props",
+   "avoid": [
+    "stage",
+    "hall",
+    "foyer",
+    "backstage",
+    "dressing"
+   ],
+   "why": "Kessel kommt aus der Unterbühne in den Fundus, ohne über die Bühne zu müssen."
+  },
+  {
+   "type": "path_avoids",
+   "from": "props",
+   "to": "office",
+   "avoid": [
+    "stage",
+    "hall",
+    "foyer",
+    "backstage",
+    "dressing"
+   ],
+   "why": "Kessel geht vom Fundus in die Direktion, ohne Bühne oder Hinterbühne zu betreten."
+  },
+  {
+   "type": "closer",
+   "from": "backstage",
+   "near": "office",
+   "far": "foyer",
+   "why": "Giese hört das Poltern aus der Direktion, Fräulein Brock im Foyer hört es nicht."
+  },
+  {
+   "type": "on_path",
+   "object": "loescheimer",
+   "from": "office",
+   "to": "promptbox",
+   "avoid": [
+    "stage",
+    "hall",
+    "foyer",
+    "backstage",
+    "dressing",
+    "props"
+   ],
+   "within": 3,
+   "why": "Kessel vergräbt die Kordel auf dem Rückweg in den Kasten im Löschsand."
+  }
+ ],
+ "dialog": {
+  "kessel": {
+   "intro": "Ludwig Kessel, der Verfasser des Stückes. Ein entsetzlicher Vorfall, und das am Vorabend meiner Uraufführung.",
+   "topics": {
+    "alibi": {
+     "label": "Wo er am Abend war: im Souffleurkasten",
+     "examples": [
+      "Wo waren Sie gestern Abend?",
+      "Haben Sie ein Alibi?",
+      "Wo saßen Sie während der Probe?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Ich habe selbst souffliert, weil der Souffleur krank ist. Von acht bis zum Probenende um Viertel nach neun saß ich im Souffleurkasten, ohne eine einzige Unterbrechung.",
+       "gives": [
+        "c_kessel_alibi"
+       ]
+      }
+     ]
+    },
+    "probe": {
+     "label": "Der Ablauf der Probe im zweiten Akt, der Lichtausfall, der Briefmonolog und das Einhelfen",
+     "examples": [
+      "Wie verlief die Probe?",
+      "Was geschah auf der Bühne, als das Licht ausfiel?",
+      "Mussten Sie Fräulein Voss einhelfen?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Die Probe verlief ordentlich. Dass im Bühnenhaus eine Weile das Licht fehlte, wissen Sie gewiss schon.",
+       "gives": []
+      },
+      {
+       "requires": [
+        "c_kessel_alibi"
+       ],
+       "say": "Ich saß im Dunkeln und wartete. Als das Licht wieder brannte, sprach Fräulein Voss den Briefmonolog, das Herzstück des Aktes. Zweimal musste ich ihr einhelfen, sie ist im Text nicht sicher.",
+       "gives": [
+        "c_kessel_monolog"
+       ]
+      }
+     ]
+    },
+    "stueck": {
+     "label": "Sein Stück, wer es geschrieben hat, Emil Thoma und die Uraufführung",
+     "examples": [
+      "Haben Sie das Stück allein geschrieben?",
+      "Wer war Emil Thoma?",
+      "Wird die Uraufführung stattfinden?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Jede Zeile stammt von mir, drei Jahre Arbeit. Die Uraufführung findet statt, das bin ich dem Direktor schuldig.",
+       "gives": []
+      }
+     ]
+    },
+    "victim": {
+     "label": "Sein Verhältnis zum Direktor Wendland",
+     "examples": [
+      "Wie standen Sie zu Wendland?",
+      "Kamen Sie mit dem Direktor aus?",
+      "Was für ein Mensch war der Direktor?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Wendland hat an mein Stück geglaubt, als es kein anderes Haus wollte. Wir waren uns in allem einig.",
+       "gives": []
+      }
+     ]
+    },
+    "seen_heard": {
+     "label": "Was er am Abend gesehen oder gehört hat",
+     "examples": [
+      "Ist Ihnen am Abend etwas aufgefallen?",
+      "Haben Sie etwas Ungewöhnliches gehört?",
+      "Haben Sie jemanden gesehen?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Aus dem Kasten sieht man nur die Bühne, und auch die nur von unten. Gehört habe ich nichts als den Text.",
+       "gives": []
+      }
+     ]
+    },
+    "suspicion": {
+     "label": "Wen er verdächtigt",
+     "examples": [
+      "Wen verdächtigen Sie?",
+      "Wer hatte einen Grund, ihn zu töten?",
+      "Wem trauen Sie die Tat zu?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Ich beschuldige ungern jemanden. Doch Giese hat seit Monaten keinen Lohn gesehen, und er trinkt.",
+       "gives": []
+      }
+     ]
+    }
+   },
+   "present": {
+    "c_manuscript": {
+     "say": "Die alte Handschrift. Nun gut, Thoma hat mir seinerzeit ein wenig geholfen, mehr nicht. Wendland kannte das Heft seit einer Woche. Er machte daraus eine große Sache.",
+     "gives": [
+      "c_kessel_ms"
+     ]
+    },
+    "c_contra": {
+     "say": "Gestrichen? Dann habe ich mich im Akt geirrt. Im Dunkeln verliert man das Gefühl für die Zeit.",
+     "gives": []
+    }
+   },
+   "present_default": "Ich wüsste nicht, was das mit mir zu tun hätte.",
+   "fallback": [
+    "Ich fürchte, ich kann Ihnen nicht folgen.",
+    "Dazu vermag ich nichts zu sagen.",
+    "Fragen Sie mich lieber nach dem Abend."
+   ]
+  },
+  "voss": {
+   "intro": "Clara Voss. Machen Sie es kurz, ich soll morgen Abend eine Uraufführung spielen, falls es noch eine gibt.",
+   "topics": {
+    "alibi": {
+     "label": "Wo sie am Abend war",
+     "examples": [
+      "Wo waren Sie gestern Abend?",
+      "Haben Sie ein Alibi?",
+      "Wo waren Sie, als das Licht ausging?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Auf der Bühne, wo sonst? Den ganzen Abend. Auch als das Licht ausging, bin ich dort stehen geblieben und habe gewartet.",
+       "gives": [
+        "c_voss_alibi"
+       ]
+      }
+     ]
+    },
+    "probe": {
+     "label": "Der Ablauf der Probe, der Briefmonolog und was nach dem Lichtausfall gespielt wurde",
+     "examples": [
+      "Wie verlief die Probe?",
+      "Haben Sie den Briefmonolog gesprochen?",
+      "Wo haben Sie nach dem Lichtausfall weitergemacht?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Wir hatten zwölf Minuten verloren. Als das Licht wieder da war, habe ich den Briefmonolog gestrichen und beim Auftritt des Dieners weitergemacht. Der Monolog wurde gestern gar nicht gesprochen.",
+       "gives": [
+        "c_voss_skipped"
+       ]
+      }
+     ]
+    },
+    "seen_heard": {
+     "label": "Was sie am Abend gesehen oder gehört hat, auch ihr Rufen in den Souffleurkasten",
+     "examples": [
+      "Ist Ihnen am Abend etwas aufgefallen?",
+      "Haben Sie etwas Ungewöhnliches gehört?",
+      "Haben Sie im Dunkeln nach jemandem gerufen?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Es war stockfinster, was soll ich da gesehen haben? Giese hat irgendwo geflucht, das war alles.",
+       "gives": []
+      },
+      {
+       "requires": [
+        "c_kessel_alibi"
+       ],
+       "say": "Kessel will im Kasten gesessen haben? Als das Licht ausging, habe ich zweimal hinuntergerufen, ob er Streichhölzer hat. Niemand hat geantwortet.",
+       "gives": [
+        "c_called"
+       ]
+      }
+     ]
+    },
+    "victim": {
+     "label": "Ihr Verhältnis zum Direktor Wendland und sein Streit mit Kessel am Nachmittag",
+     "examples": [
+      "Wie standen Sie zu Wendland?",
+      "Hatte der Direktor Streit mit jemandem?",
+      "Was für ein Mensch war der Direktor?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Er war ein Rechner, kein Künstler. Am Nachmittag hörte ich ihn durch die Tür zu Kessel sagen: 'Morgen früh weiß es die Zeitung.' Worum es ging, weiß ich nicht.",
+       "gives": [
+        "c_quarrel"
+       ]
+      }
+     ]
+    },
+    "rolle": {
+     "label": "Ihre Rolle und ob sie umbesetzt werden sollte",
+     "examples": [
+      "Sollte Ihre Rolle neu besetzt werden?",
+      "Wollte Wendland eine andere Schauspielerin?",
+      "War der Direktor mit Ihrem Spiel zufrieden?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Die Rolle sitzt mir wie ein Handschuh. Fragen Sie das Publikum, nicht mich.",
+       "gives": []
+      }
+     ]
+    },
+    "suspicion": {
+     "label": "Wen sie verdächtigt",
+     "examples": [
+      "Wen verdächtigen Sie?",
+      "Wer hatte einen Grund, ihn zu töten?",
+      "Wem trauen Sie die Tat zu?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Die kleine Brock zählt ihre Kasse seit Tagen dreimal. Wer so zählt, dem fehlt etwas.",
+       "gives": []
+      }
+     ]
+    }
+   },
+   "present": {
+    "c_papers": {
+     "say": "Den Brief nach Berlin kenne ich. Ich habe ihn schon am Nachmittag gelesen, er lag offen in der Ablage. Schön war das nicht, aber deswegen bringt man niemanden um.",
+     "gives": [
+      "c_voss_knew"
+     ]
+    },
+    "c_giese_admits": {
+     "say": "Er hat es Ihnen also gesagt. Ja, von 20:38 bis 20:50 stand ich bei ihm auf der Hinterbühne und hielt die Laterne. Ich hatte ihm versprochen zu schweigen, sonst ist er seine Stelle los.",
+     "gives": [
+      "c_voss_confirms"
+     ]
+    }
+   },
+   "present_default": "Und was soll ich damit anfangen?",
+   "fallback": [
+    "Wie bitte? Das müssen Sie mir anders sagen.",
+    "Davon verstehe ich nichts.",
+    "Fragen Sie mich etwas, das ich wissen kann."
+   ]
+  },
+  "giese": {
+   "intro": "Giese. Bühnenmeister. Ich hab zu tun, der Vorhang klemmt.",
+   "topics": {
+    "alibi": {
+     "label": "Wo er am Abend war und wie er die Sicherung gewechselt hat",
+     "examples": [
+      "Wo waren Sie gestern Abend?",
+      "Haben Sie ein Alibi?",
+      "Wer hat die Sicherung gewechselt?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "An der Schalttafel, hinten. Den ganzen Abend. Die Sicherung hab ich allein gewechselt, dafür brauch ich keinen.",
+       "gives": [
+        "c_giese_alibi"
+       ]
+      }
+     ]
+    },
+    "seen_heard": {
+     "label": "Was er am Abend gehört hat: das Poltern aus der Direktion während des Lichtausfalls",
+     "examples": [
+      "Haben Sie etwas Ungewöhnliches gehört?",
+      "Ist Ihnen am Abend etwas aufgefallen?",
+      "Gab es ein Geräusch aus der Direktion?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Gepoltert hat es. Etwa zwei Minuten nachdem die Sicherung durch war, aus Richtung Direktion. Wie ein Stuhl, der umfällt. Dachte, der Chef stößt sich im Dunkeln.",
+       "gives": [
+        "c_fall"
+       ]
+      }
+     ]
+    },
+    "gang": {
+     "label": "Wen er im Gang gesehen hat: der Mann in der hellen Weste auf dem Weg zum Fundus",
+     "examples": [
+      "Haben Sie jemanden im Gang gesehen?",
+      "Ging jemand zum Fundus?",
+      "Wer trug eine helle Weste?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Im Gang? Da läuft immer mal einer. Hab nicht drauf geachtet.",
+       "gives": []
+      },
+      {
+       "requires": [
+        "c_kessel_alibi"
+       ],
+       "say": "Ohne Unterbrechung im Kasten, sagt er? Kurz nach halb neun ging einer in heller Weste durch den Gang zum Fundus, die Tür stand offen. Eine helle Weste hatte gestern nur Kessel an.",
+       "gives": [
+        "c_giese_saw"
+       ]
+      }
+     ]
+    },
+    "fundus": {
+     "label": "Der Fundus, der Königsmantel und seine Goldkordel",
+     "examples": [
+      "Wann haben Sie den Königsmantel zuletzt gesehen?",
+      "War die Goldkordel am Mantel?",
+      "Wer räumt die Kostüme in den Fundus?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Den Königsmantel hab ich um acht selbst zurückgehängt. Die Goldkordel war eingezogen, da fehlte nichts.",
+       "gives": [
+        "c_robe_whole"
+       ]
+      }
+     ]
+    },
+    "victim": {
+     "label": "Sein Verhältnis zum Direktor Wendland",
+     "examples": [
+      "Wie standen Sie zu Wendland?",
+      "Kamen Sie mit dem Direktor aus?",
+      "Was für ein Mensch war der Direktor?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Er war der Chef. Er hat gesagt, was gemacht wird, ich hab's gemacht.",
+       "gives": []
+      }
+     ]
+    },
+    "suspicion": {
+     "label": "Wen er verdächtigt",
+     "examples": [
+      "Wen verdächtigen Sie?",
+      "Wer hatte einen Grund, ihn zu töten?",
+      "Wem trauen Sie die Tat zu?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Weiß ich nicht. Die Voss hat sich mit ihm gezankt, wegen ihrer Rolle. Aber das tun die immer.",
+       "gives": []
+      }
+     ]
+    }
+   },
+   "present": {
+    "c_flask": {
+     "say": "Den haben Sie gefunden. Also gut, ich hatte getrunken. Die Hände haben gezittert. Die Voss hat mir am Sicherungskasten die Laterne gehalten, von 20:38 bis 20:50. Sagen Sie's keinem.",
+     "gives": [
+      "c_giese_admits"
+     ]
+    },
+    "c_papers": {
+     "say": "Stimmt. Drei Monate hat er mir den Lohn einbehalten. Wegen Trunkenheit im Dienst, hat er gesagt.",
+     "gives": [
+      "c_giese_wages"
+     ]
+    }
+   },
+   "present_default": "Kenn ich nicht. Geht mich nichts an.",
+   "fallback": [
+    "Was? Versteh ich nicht.",
+    "Keine Ahnung.",
+    "Fragen Sie was anderes."
+   ]
+  },
+  "brock": {
+   "intro": "Henni Brock, ich mache die Kasse. Ich habe ihn gefunden, um halb zehn, als ich die Kassette hinaufbrachte.",
+   "topics": {
+    "alibi": {
+     "label": "Wo sie am Abend war und das Gespräch am Fernsprecher",
+     "examples": [
+      "Wo waren Sie gestern Abend?",
+      "Haben Sie ein Alibi?",
+      "Wann haben Sie telefoniert?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Im Foyer an der Kasse, den ganzen Abend. Von 20:36 bis 20:44 war ich am Fernsprecher, eine Kartenbestellung.",
+       "gives": [
+        "c_brock_alibi"
+       ]
+      }
+     ]
+    },
+    "seen_heard": {
+     "label": "Was sie am Abend gehört hat: ihr Anläuten in der Direktion und was Wendland am Haustelefon sagte",
+     "examples": [
+      "Haben Sie etwas Ungewöhnliches gehört?",
+      "Ist Ihnen am Abend etwas aufgefallen?",
+      "Haben Sie am Abend noch mit dem Direktor gesprochen?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Die Anruferin wollte erst den Direktor selbst. Um 20:37 habe ich über das Haustelefon in der Direktion angeläutet. Er sagte: 'Jetzt nicht, ich habe Besuch', und legte auf.",
+       "gives": [
+        "c_house_call"
+       ]
+      }
+     ]
+    },
+    "autor": {
+     "label": "Was sie über Kessel, Emil Thoma und die alte Handschrift weiß",
+     "examples": [
+      "Kennen Sie den Namen Emil Thoma?",
+      "Was wissen Sie über Kessels Stück?",
+      "Von wem ist die alte Handschrift?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Herr Kessel? Der redet nicht mit der Kasse. Über sein Stück weiß ich nur, was auf dem Plakat steht.",
+       "gives": []
+      },
+      {
+       "requires": [
+        "c_manuscript"
+       ],
+       "say": "Emil Thoma, den kannte ich. Er war Kessels Zimmernachbar und ist 1920 gestorben. Kessel hat damals sein Zimmer ausgeräumt.",
+       "gives": [
+        "c_thoma"
+       ]
+      }
+     ]
+    },
+    "kasse": {
+     "label": "Die Abendkasse und ob Geld fehlt",
+     "examples": [
+      "Stimmt Ihre Kasse?",
+      "Fehlt Geld in der Abendkasse?",
+      "Hat der Direktor die Abrechnung geprüft?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Die Kasse stimmt auf den Pfennig. Das können Sie nachzählen.",
+       "gives": []
+      }
+     ]
+    },
+    "victim": {
+     "label": "Ihr Verhältnis zum Direktor Wendland",
+     "examples": [
+      "Wie standen Sie zu Wendland?",
+      "Kamen Sie mit dem Direktor aus?",
+      "Was für ein Mensch war der Direktor?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Er war genau, mit jedem Groschen. Aber er hat mich immer anständig behandelt.",
+       "gives": []
+      }
+     ]
+    },
+    "suspicion": {
+     "label": "Wen sie verdächtigt",
+     "examples": [
+      "Wen verdächtigen Sie?",
+      "Wer hatte einen Grund, ihn zu töten?",
+      "Wem trauen Sie die Tat zu?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Das darf ich doch nicht sagen. Aber Fräulein Voss kam am Nachmittag ganz weiß aus der Direktion.",
+       "gives": []
+      }
+     ]
+    }
+   },
+   "present": {
+    "c_cashnote": {
+     "say": "Das hat er aufgeschrieben? Ja, ich habe 80 Mark aus der Abendkasse geliehen, für die Miete. Heute wollte er mich zur Rede stellen. Ich hätte es zurückgelegt.",
+     "gives": [
+      "c_brock_admits"
+     ]
+    }
+   },
+   "present_default": "Dazu kann ich leider gar nichts sagen.",
+   "fallback": [
+    "Verzeihung, das habe ich nicht verstanden.",
+    "Das weiß ich wirklich nicht.",
+    "Da müssen Sie jemand anderen fragen."
+   ]
+  },
+  "petzold": {
+   "intro": "Wachtmeister Petzold. Das Haus war über Nacht verschlossen, die Aussagen sind aufgenommen. Wenn draußen etwas nachzufragen ist, sagen Sie es mir.",
+   "topics": {
+    "aussagen": {
+     "label": "Protokoll: was alle vier über ihren Abend angegeben haben (alle Alibis)",
+     "examples": [
+      "Was haben die vier ausgesagt?",
+      "Lesen Sie mir das Protokoll vor.",
+      "Wo wollen die Verdächtigen gewesen sein?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Herr Kessel: von acht bis Viertel nach neun ohne Unterbrechung im Souffleurkasten. Fräulein Voss: den ganzen Abend auf der Bühne, auch im Dunkeln. Giese: an der Schalttafel, die Sicherung allein gewechselt. Fräulein Brock: im Foyer, von 20:36 bis 20:44 am Fernsprecher.",
+       "gives": [
+        "c_kessel_alibi",
+        "c_voss_alibi",
+        "c_giese_alibi",
+        "c_brock_alibi"
+       ]
+      }
+     ]
+    },
+    "leiche": {
+     "label": "Der Tote: Todeszeit, Spuren am Hals und womit er erdrosselt wurde",
+     "examples": [
+      "Wie wurde er getötet?",
+      "Was sagt der Polizeiarzt?",
+      "Womit wurde er erdrosselt?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Der Polizeiarzt sagt: erdrosselt, zwischen halb neun und neun. Am Hals der Abdruck einer dicken gedrehten Schnur, im Kragen goldene Fäden. Die Schnur selbst haben wir nicht.",
+       "gives": [
+        "c_body"
+       ]
+      }
+     ]
+    },
+    "anruf": {
+     "label": "Auftrag: beim Fernsprechamt nachfragen, ob und wann Fräulein Brock telefoniert hat",
+     "examples": [
+      "Prüfen Sie das Telefongespräch von Fräulein Brock.",
+      "Fragen Sie beim Fernsprechamt nach.",
+      "Stimmt die Sache mit der Kartenbestellung?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Welches Gespräch soll ich prüfen? Dazu brauche ich erst eine Angabe oder eine Notiz.",
+       "gives": []
+      },
+      {
+       "requires": [
+        [
+         "c_brock_alibi",
+         "c_phone_note"
+        ]
+       ],
+       "say": "Ich habe beim Fernsprechamt nachgefragt. Das Gespräch zwischen dem Anschluss Lindner und dem Foyer dauerte von 20:36 bis 20:44.",
+       "gives": [
+        "c_phone_check"
+       ]
+      }
+     ]
+    },
+    "haus": {
+     "label": "Türen, Zugänge und das Licht im Haus",
+     "examples": [
+      "Waren die Türen verschlossen?",
+      "Konnte jemand von draußen herein?",
+      "Welche Räume waren dunkel?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Kein Einbruch, die Außentüren waren zu. Wer es war, der war im Haus. Das Foyer hat einen eigenen Stromkreis, dort blieb es hell.",
+       "gives": []
+      }
+     ]
+    }
+   },
+   "present": {},
+   "present_default": "Ist notiert.",
+   "fallback": [
+    "Wie meinen Sie das?",
+    "Darüber habe ich nichts im Protokoll.",
+    "Das müssten Sie die Leute selbst fragen."
+   ]
+  }
+ }
+}

@@ -372,9 +372,7 @@
     "name": "Kaminbesteck"
    },
    "requires": [],
-   "supports": [
-    "f_weapon"
-   ]
+   "supports": []
   },
   {
    "id": "c_folder",

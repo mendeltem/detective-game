@@ -250,7 +250,7 @@ def build(case, plan):
         t, why = wc["type"], wc.get("why", "")
         if t == "sees":
             ok = has_opening(windows, wc["from"], wc["to"]) or has_opening(doors, wc["from"], wc["to"])
-            msg = "window between %s and %s" % (wc["from"], wc["to"])
+            msg = "window or door between %s and %s" % (wc["from"], wc["to"])
         elif t == "outside_door":
             ok = has_opening(doors, wc["room"], wc["to"])
             msg = "door from %s to %s" % (wc["room"], wc["to"])
