@@ -13,7 +13,7 @@ button:hover { border-color: var(--gold); }
 button.quiet { background: transparent; color: var(--dim); }
 #btn-accuse { background: var(--red); border-color: #7d2f25; }
 main { display: flex; gap: 16px; padding: 16px; align-items: flex-start; }
-#stage { position: relative; flex: 0 0 auto; }
+#stage { position: relative; flex: 0 1 auto; max-width: 100%; }
 canvas { display: block; border: 1px solid var(--line); border-radius: 4px; background: #0e0c0a; max-width: 100%; }
 #hint { min-height: 26px; padding: 4px 2px; color: var(--dim); font-style: italic; }
 aside { flex: 1 1 260px; min-width: 240px; max-height: calc(100vh - 100px); overflow-y: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 12px 14px; }

@@ -155,7 +155,7 @@ $("btn-restart").onclick = () => begin();
 async function begin(caseId) {
   S = await api("start", { case: caseId });
   W = S.world; me = { x: W.start.x, y: W.start.y }; talking = null; route = []; shown = new Set();
-  cv.width = W.w * T; cv.height = W.h * T;
+  cv.width = W.w * T; cv.height = W.h * T; $("stage").style.width = cv.width + 2 + "px";
   $("title").textContent = S.title; document.title = S.title;
   $("model").textContent = S.llm.ok ? "Sprachmodell: " + S.llm.model : "ohne Sprachmodell: Themenknöpfe";
   $("model").className = "pill" + (S.llm.ok ? " on" : "");
