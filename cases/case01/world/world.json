@@ -1,0 +1,400 @@
+{
+ "case": "case01",
+ "w": 34,
+ "h": 23,
+ "tiles": [
+  "#######                           ",
+  "#.....#,,,,,,,,,,,,,,,,,,,,,,,,,, ",
+  "#.....#,,,,,,,,,,,,,,,,,,,,,,,,,, ",
+  "#.....+,,,,,,,,,,,,,,,,,,,,,,,,,, ",
+  "#.....#,,,,,,,,,,,,,,,,,,,,,,,,,, ",
+  "#.....#,,,,,,,,,,,,,,,,,,,,,,,,,, ",
+  "#######,,,,,,,,,,,,,,,,,,,,,,,,,, ",
+  "#########+################=#######",
+  "#..........#.......#.............#",
+  "#..........#.......#.............#",
+  "#..........#.......#.............#",
+  "#..........+.......+.............#",
+  "#..........#.......#.............#",
+  "#..........#.......#.............#",
+  "#..........#.......#.............#",
+  "###############+##################",
+  "#..........#.........#...........#",
+  "#..........#.........#...........#",
+  "#..........#.........#...........#",
+  "#..........+.........+...........#",
+  "#..........#.........#...........#",
+  "#..........#.........#...........#",
+  "##################################"
+ ],
+ "legend": {
+  "#": "wall",
+  ".": "floor",
+  ",": "ground outside",
+  "+": "door",
+  "=": "window",
+  " ": "nothing"
+ },
+ "areas": [
+  {
+   "id": "coach_house",
+   "name": "Remise",
+   "kind": "room",
+   "rect": [
+    1,
+    1,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "yard",
+   "name": "Hof",
+   "kind": "outdoor",
+   "rect": [
+    7,
+    1,
+    26,
+    6
+   ]
+  },
+  {
+   "id": "study",
+   "name": "Arbeitszimmer",
+   "kind": "room",
+   "rect": [
+    1,
+    8,
+    10,
+    7
+   ]
+  },
+  {
+   "id": "corridor",
+   "name": "Flur",
+   "kind": "room",
+   "rect": [
+    12,
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "music",
+   "name": "Musikzimmer",
+   "kind": "room",
+   "rect": [
+    20,
+    8,
+    13,
+    7
+   ]
+  },
+  {
+   "id": "dining",
+   "name": "Esszimmer",
+   "kind": "room",
+   "rect": [
+    1,
+    16,
+    10,
+    6
+   ]
+  },
+  {
+   "id": "hall",
+   "name": "Halle",
+   "kind": "room",
+   "rect": [
+    12,
+    16,
+    9,
+    6
+   ]
+  },
+  {
+   "id": "kitchen",
+   "name": "Küche",
+   "kind": "room",
+   "rect": [
+    22,
+    16,
+    11,
+    6
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "a": "coach_house",
+   "b": "yard",
+   "x": 6,
+   "y": 3
+  },
+  {
+   "a": "study",
+   "b": "yard",
+   "x": 9,
+   "y": 7
+  },
+  {
+   "a": "study",
+   "b": "corridor",
+   "x": 11,
+   "y": 11
+  },
+  {
+   "a": "corridor",
+   "b": "music",
+   "x": 19,
+   "y": 11
+  },
+  {
+   "a": "corridor",
+   "b": "hall",
+   "x": 15,
+   "y": 15
+  },
+  {
+   "a": "hall",
+   "b": "dining",
+   "x": 11,
+   "y": 19
+  },
+  {
+   "a": "hall",
+   "b": "kitchen",
+   "x": 21,
+   "y": 19
+  }
+ ],
+ "windows": [
+  {
+   "a": "music",
+   "b": "yard",
+   "x": 26,
+   "y": 7
+  }
+ ],
+ "objects": [
+  {
+   "id": "standuhr",
+   "name": "Standuhr",
+   "area": "study",
+   "clue": "c_clock",
+   "x": 1,
+   "y": 10
+  },
+  {
+   "id": "schuerhaken",
+   "name": "Kaminbesteck",
+   "area": "study",
+   "clue": "c_poker",
+   "x": 2,
+   "y": 8
+  },
+  {
+   "id": "gruene_mappe",
+   "name": "Grüne Mappe",
+   "area": "study",
+   "clue": "c_folder",
+   "x": 5,
+   "y": 8
+  },
+  {
+   "id": "kamin",
+   "name": "Kamin",
+   "area": "study",
+   "clue": "c_burnt",
+   "x": 10,
+   "y": 9
+  },
+  {
+   "id": "kassenbuch",
+   "name": "Kassenbuch",
+   "area": "study",
+   "clue": "c_ledger",
+   "x": 9,
+   "y": 14
+  },
+  {
+   "id": "briefablage",
+   "name": "Briefablage",
+   "area": "study",
+   "clue": "c_papers",
+   "x": 6,
+   "y": 14
+  },
+  {
+   "id": "schuerze",
+   "name": "Schürze am Haken",
+   "area": "kitchen",
+   "clue": "c_letter",
+   "x": 22,
+   "y": 17
+  },
+  {
+   "id": "regentonne",
+   "name": "Regentonne",
+   "area": "yard",
+   "clue": "c_barrel",
+   "x": 7,
+   "y": 5
+  },
+  {
+   "id": "hofboden",
+   "name": "Aufgeweichter Hofboden",
+   "area": "yard",
+   "clue": "c_tracks",
+   "x": 7,
+   "y": 1
+  },
+  {
+   "id": "decor_1",
+   "name": "Bücherregal",
+   "area": "study",
+   "clue": null,
+   "x": 3,
+   "y": 14
+  },
+  {
+   "id": "decor_2",
+   "name": "Globus",
+   "area": "study",
+   "clue": null,
+   "x": 1,
+   "y": 13
+  },
+  {
+   "id": "decor_3",
+   "name": "Garderobe",
+   "area": "hall",
+   "clue": null,
+   "x": 12,
+   "y": 17
+  },
+  {
+   "id": "decor_4",
+   "name": "Schirmständer",
+   "area": "hall",
+   "clue": null,
+   "x": 20,
+   "y": 21
+  },
+  {
+   "id": "decor_5",
+   "name": "Klavier",
+   "area": "music",
+   "clue": null,
+   "x": 20,
+   "y": 9
+  },
+  {
+   "id": "decor_6",
+   "name": "Notenständer",
+   "area": "music",
+   "clue": null,
+   "x": 32,
+   "y": 11
+  },
+  {
+   "id": "decor_7",
+   "name": "Herd",
+   "area": "kitchen",
+   "clue": null,
+   "x": 30,
+   "y": 16
+  },
+  {
+   "id": "decor_8",
+   "name": "Geschirrschrank",
+   "area": "kitchen",
+   "clue": null,
+   "x": 30,
+   "y": 21
+  },
+  {
+   "id": "decor_9",
+   "name": "Esstisch",
+   "area": "dining",
+   "clue": null,
+   "x": 1,
+   "y": 18
+  },
+  {
+   "id": "decor_10",
+   "name": "Anrichte",
+   "area": "dining",
+   "clue": null,
+   "x": 10,
+   "y": 17
+  },
+  {
+   "id": "decor_11",
+   "name": "Brunnen",
+   "area": "yard",
+   "clue": null,
+   "x": 24,
+   "y": 1
+  },
+  {
+   "id": "decor_12",
+   "name": "Holzstapel",
+   "area": "yard",
+   "clue": null,
+   "x": 27,
+   "y": 6
+  },
+  {
+   "id": "decor_13",
+   "name": "Kutsche des Doktors",
+   "area": "coach_house",
+   "clue": null,
+   "x": 1,
+   "y": 2
+  }
+ ],
+ "people": [
+  {
+   "id": "brandt",
+   "name": "Dr. Emil Brandt",
+   "area": "dining",
+   "x": 5,
+   "y": 18
+  },
+  {
+   "id": "lang",
+   "name": "Viktor Lang",
+   "area": "yard",
+   "x": 19,
+   "y": 3
+  },
+  {
+   "id": "helene",
+   "name": "Helene Falkenrath",
+   "area": "music",
+   "x": 26,
+   "y": 11
+  },
+  {
+   "id": "martha",
+   "name": "Martha Kruse",
+   "area": "kitchen",
+   "x": 27,
+   "y": 18
+  },
+  {
+   "id": "hinrichs",
+   "name": "Wachtmeister Hinrichs",
+   "area": "hall",
+   "x": 16,
+   "y": 18
+  }
+ ],
+ "start": {
+  "x": 15,
+  "y": 19,
+  "area": "hall"
+ }
+}

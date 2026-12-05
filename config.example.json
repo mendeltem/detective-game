@@ -1,0 +1,8 @@
+{
+  "port": 8777,
+  "llm_url": "http://127.0.0.1:11434/v1",
+  "llm_model": "qwen3.5:9b",
+  "llm_key": "",
+  "llm_extra": {},
+  "case": "case01"
+}

@@ -1,0 +1,1797 @@
+{
+ "format": 1,
+ "id": "case01",
+ "title": "Die stehengebliebene Uhr",
+ "language": "de",
+ "difficulty": "easy",
+ "setting": "Landhaus Erlengrund, Oktober 1894",
+ "intro": "Landhaus Erlengrund, ein nasser Oktobermorgen 1894. Der Uhrenfabrikant Konrad Falkenrath wurde gestern Abend um halb elf erschlagen in seinem Arbeitszimmer gefunden. Wachtmeister Hinrichs hat das Haus abgeriegelt. Vier Menschen waren am Abend im Haus. Finden Sie heraus, wer es war, womit und warum.",
+ "crime": {
+  "victim": "falkenrath",
+  "place": "study",
+  "time": "21:10"
+ },
+ "solution": {
+  "culprit": "brandt",
+  "weapon": "clock_weight",
+  "motive": "debt",
+  "story": "Dr. Brandt schuldete Falkenrath 4.000 Mark, fällig am Monatsende. Um 20:45 tat er, als fahre er zu einer Patientin, blieb aber im Hof. Um 21:05 ging er durch die Seitentür ins Arbeitszimmer und bat um Aufschub. Falkenrath lehnte ab. Brandt griff das Messinggewicht aus dem offenen Uhrkasten und schlug zu; die Uhr blieb um 21:10 stehen. Er verbrannte den Schuldschein, warf das Gewicht in die Regentonne, wartete in der Remise und kam um 21:45 durch die Vordertür 'zurück'."
+ },
+ "options": {
+  "weapons": [
+   {
+    "id": "clock_weight",
+    "name": "Messinggewicht der Standuhr"
+   },
+   {
+    "id": "poker",
+    "name": "Schürhaken"
+   },
+   {
+    "id": "candlestick",
+    "name": "Kerzenleuchter"
+   },
+   {
+    "id": "paperweight",
+    "name": "Briefbeschwerer"
+   }
+  ],
+  "motives": [
+   {
+    "id": "debt",
+    "name": "Ein Schuldschein, den er nicht bezahlen konnte"
+   },
+   {
+    "id": "embezzlement",
+    "name": "Eine entdeckte Unterschlagung"
+   },
+   {
+    "id": "inheritance",
+    "name": "Ein Testament, das geändert werden sollte"
+   },
+   {
+    "id": "dismissal",
+    "name": "Eine Kündigung nach zwanzig Jahren"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "falkenrath",
+   "name": "Konrad Falkenrath",
+   "role": "Uhrenfabrikant, das Opfer",
+   "suspect": false
+  },
+  {
+   "id": "brandt",
+   "name": "Dr. Emil Brandt",
+   "role": "Hausarzt",
+   "suspect": true,
+   "at": "dining",
+   "voice": "glatt, höflich, etwas herablassend"
+  },
+  {
+   "id": "lang",
+   "name": "Viktor Lang",
+   "role": "Geschäftspartner",
+   "suspect": true,
+   "at": "yard",
+   "voice": "knapp, gereizt, raucht"
+  },
+  {
+   "id": "helene",
+   "name": "Helene Falkenrath",
+   "role": "Nichte und Erbin",
+   "suspect": true,
+   "at": "music",
+   "voice": "leise, stolz, verweint",
+   "short": "Helene"
+  },
+  {
+   "id": "martha",
+   "name": "Martha Kruse",
+   "role": "Haushälterin",
+   "suspect": true,
+   "at": "kitchen",
+   "voice": "direkt, kurz angebunden, misstrauisch; Hochdeutsch"
+  },
+  {
+   "id": "hinrichs",
+   "name": "Wachtmeister Hinrichs",
+   "role": "Dorfpolizist, hilft Ihnen",
+   "suspect": false,
+   "at": "hall",
+   "voice": "dienstlich, gutmütig"
+  }
+ ],
+ "places": [
+  {
+   "id": "study",
+   "name": "Arbeitszimmer",
+   "on_map": true
+  },
+  {
+   "id": "corridor",
+   "name": "Flur",
+   "on_map": true
+  },
+  {
+   "id": "hall",
+   "name": "Halle",
+   "on_map": true
+  },
+  {
+   "id": "dining",
+   "name": "Esszimmer",
+   "on_map": true
+  },
+  {
+   "id": "kitchen",
+   "name": "Küche",
+   "on_map": true
+  },
+  {
+   "id": "music",
+   "name": "Musikzimmer",
+   "on_map": true
+  },
+  {
+   "id": "yard",
+   "name": "Hof",
+   "on_map": true
+  },
+  {
+   "id": "coach_house",
+   "name": "Remise",
+   "on_map": true
+  },
+  {
+   "id": "village",
+   "name": "Dorf",
+   "on_map": false
+  }
+ ],
+ "timeline": [
+  {
+   "who": "falkenrath",
+   "from": "19:00",
+   "to": "20:00",
+   "place": "dining",
+   "what": "Abendessen"
+  },
+  {
+   "who": "falkenrath",
+   "from": "20:00",
+   "to": "21:11",
+   "place": "study",
+   "what": "arbeitet, reguliert die Standuhr"
+  },
+  {
+   "who": "lang",
+   "from": "19:00",
+   "to": "20:00",
+   "place": "dining",
+   "what": "Abendessen"
+  },
+  {
+   "who": "lang",
+   "from": "20:00",
+   "to": "20:15",
+   "place": "hall",
+   "what": "wartet"
+  },
+  {
+   "who": "lang",
+   "from": "20:15",
+   "to": "20:30",
+   "place": "study",
+   "what": "Streit mit Falkenrath"
+  },
+  {
+   "who": "lang",
+   "from": "20:30",
+   "to": "22:00",
+   "place": "village",
+   "what": "Fußweg, ab 20:50 im Gasthof Zum Anker"
+  },
+  {
+   "who": "helene",
+   "from": "19:00",
+   "to": "20:00",
+   "place": "dining",
+   "what": "Abendessen"
+  },
+  {
+   "who": "helene",
+   "from": "20:00",
+   "to": "21:05",
+   "place": "music",
+   "what": "spielt Klavier bis 21:00, schließt das Fenster"
+  },
+  {
+   "who": "helene",
+   "from": "21:05",
+   "to": "21:30",
+   "place": "kitchen",
+   "what": "bei Martha, Brief an den Verlobten"
+  },
+  {
+   "who": "helene",
+   "from": "21:30",
+   "to": "22:30",
+   "place": "music",
+   "what": "liest"
+  },
+  {
+   "who": "martha",
+   "from": "19:00",
+   "to": "20:45",
+   "place": "kitchen",
+   "what": "Abendessen, Abwasch"
+  },
+  {
+   "who": "martha",
+   "from": "20:45",
+   "to": "20:50",
+   "place": "study",
+   "what": "bringt Tee"
+  },
+  {
+   "who": "martha",
+   "from": "20:50",
+   "to": "21:45",
+   "place": "kitchen",
+   "what": "Küche, ab 21:05 mit Helene"
+  },
+  {
+   "who": "martha",
+   "from": "21:45",
+   "to": "21:50",
+   "place": "hall",
+   "what": "nimmt Brandts Mantel ab"
+  },
+  {
+   "who": "martha",
+   "from": "21:50",
+   "to": "22:30",
+   "place": "kitchen",
+   "what": "Küche"
+  },
+  {
+   "who": "brandt",
+   "from": "19:00",
+   "to": "20:00",
+   "place": "dining",
+   "what": "Abendessen"
+  },
+  {
+   "who": "brandt",
+   "from": "20:00",
+   "to": "20:45",
+   "place": "hall",
+   "what": "raucht, zieht um 20:45 den Mantel an"
+  },
+  {
+   "who": "brandt",
+   "from": "20:45",
+   "to": "21:05",
+   "place": "coach_house",
+   "what": "wartet bei der Kutsche"
+  },
+  {
+   "who": "brandt",
+   "from": "21:05",
+   "to": "21:12",
+   "place": "study",
+   "what": "Bitte um Aufschub, Mord um 21:10"
+  },
+  {
+   "who": "brandt",
+   "from": "21:12",
+   "to": "21:45",
+   "place": "coach_house",
+   "what": "wirft das Gewicht in die Tonne, wartet"
+  },
+  {
+   "who": "brandt",
+   "from": "21:45",
+   "to": "22:30",
+   "place": "hall",
+   "what": "kommt 'zurück'"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f_time",
+   "text": "Der Mord geschah um 21:10 Uhr.",
+   "must": true,
+   "answers": "time"
+  },
+  {
+   "id": "f_weapon",
+   "text": "Die Tatwaffe ist das Messinggewicht der Standuhr.",
+   "must": true,
+   "answers": "weapon"
+  },
+  {
+   "id": "f_culprit",
+   "text": "Dr. Brandt hat den Hof nie verlassen; sein Alibi ist falsch.",
+   "must": true,
+   "answers": "culprit"
+  },
+  {
+   "id": "f_motive",
+   "text": "Brandt schuldete Falkenrath 4.000 Mark, und der Schuldschein wurde verbrannt.",
+   "must": true,
+   "answers": "motive"
+  },
+  {
+   "id": "f_lang_cleared",
+   "text": "Lang war zur Tatzeit im Gasthof.",
+   "must": false,
+   "answers": "cleared:lang"
+  },
+  {
+   "id": "f_helene_cleared",
+   "text": "Helene war zur Tatzeit in der Küche.",
+   "must": false,
+   "answers": "cleared:helene"
+  },
+  {
+   "id": "f_martha_cleared",
+   "text": "Martha war zur Tatzeit in der Küche.",
+   "must": false,
+   "answers": "cleared:martha"
+  }
+ ],
+ "clues": [
+  {
+   "id": "c_clock",
+   "type": "object",
+   "text": "Die Standuhr steht auf 21:10. Der Kasten ist offen, eines der beiden Messinggewichte fehlt.",
+   "source": {
+    "kind": "object",
+    "place": "study",
+    "object": "standuhr",
+    "name": "Standuhr"
+   },
+   "requires": [],
+   "supports": [
+    "f_time",
+    "f_weapon"
+   ]
+  },
+  {
+   "id": "c_poker",
+   "type": "object",
+   "text": "Der Schürhaken hängt sauber an seinem Platz. Er hat eine scharfe Kante.",
+   "source": {
+    "kind": "object",
+    "place": "study",
+    "object": "schuerhaken",
+    "name": "Kaminbesteck"
+   },
+   "requires": [],
+   "supports": [
+    "f_weapon"
+   ]
+  },
+  {
+   "id": "c_folder",
+   "type": "object",
+   "text": "Die grüne Mappe im Schreibtisch ist leer.",
+   "source": {
+    "kind": "object",
+    "place": "study",
+    "object": "gruene_mappe",
+    "name": "Grüne Mappe"
+   },
+   "requires": [],
+   "supports": [
+    "f_motive"
+   ]
+  },
+  {
+   "id": "c_burnt",
+   "type": "object",
+   "text": "In der Asche liegt eine verkohlte Papierecke: '…ausend Mark, zahlbar am 31. Oktober, E. Br…'",
+   "source": {
+    "kind": "object",
+    "place": "study",
+    "object": "kamin",
+    "name": "Kamin"
+   },
+   "requires": [],
+   "supports": [
+    "f_motive"
+   ]
+  },
+  {
+   "id": "c_ledger",
+   "type": "object",
+   "text": "Im Kassenbuch ist ein Fehlbetrag von 600 Mark rot angestrichen, daneben steht: 'V. L.?'",
+   "source": {
+    "kind": "object",
+    "place": "study",
+    "object": "kassenbuch",
+    "name": "Kassenbuch"
+   },
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_papers",
+   "type": "object",
+   "text": "In der Briefablage: eine Kündigung für Martha Kruse zum Quartalsende und ein Testamentsentwurf, der Helene enterbt, falls sie 'den Maler' heiratet.",
+   "source": {
+    "kind": "object",
+    "place": "study",
+    "object": "briefablage",
+    "name": "Briefablage"
+   },
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_letter",
+   "type": "object",
+   "text": "In Marthas Schürze steckt ein frankierter Brief in Helenes Handschrift an 'Herrn Julius Arndt, Kunstmaler'.",
+   "source": {
+    "kind": "object",
+    "place": "kitchen",
+    "object": "schuerze",
+    "name": "Schürze am Haken"
+   },
+   "requires": [],
+   "supports": [
+    "f_helene_cleared",
+    "f_martha_cleared"
+   ]
+  },
+  {
+   "id": "c_barrel",
+   "type": "object",
+   "text": "Auf dem Grund der Regentonne liegt ein Messinggewicht. Es passt zur Standuhr.",
+   "source": {
+    "kind": "object",
+    "place": "yard",
+    "object": "regentonne",
+    "name": "Regentonne"
+   },
+   "requires": [
+    "c_clock"
+   ],
+   "supports": [
+    "f_weapon"
+   ]
+  },
+  {
+   "id": "c_tracks",
+   "type": "object",
+   "text": "Der Hof ist vom Regen aufgeweicht. Keine Radspur führt zum Tor, weder hinaus noch herein. Die Kutsche des Doktors steht in der Remise.",
+   "source": {
+    "kind": "object",
+    "place": "yard",
+    "object": "hofboden",
+    "name": "Aufgeweichter Hofboden"
+   },
+   "requires": [],
+   "supports": [
+    "f_culprit"
+   ]
+  },
+  {
+   "id": "c_brandt_alibi",
+   "type": "statement",
+   "text": "Brandt gibt an: um 20:45 zur Witwe Petersen gefahren, zehn Minuten Weg, um 21:45 zurück.",
+   "source": [
+    {
+     "kind": "statement",
+     "person": "brandt",
+     "topic": "alibi"
+    },
+    {
+     "kind": "statement",
+     "person": "hinrichs",
+     "topic": "aussagen"
+    }
+   ],
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_brandt_wet",
+   "type": "statement",
+   "text": "Brandt sagt, er sei schon auf dem Hinweg bis auf die Haut nass geworden.",
+   "source": {
+    "kind": "statement",
+    "person": "brandt",
+    "topic": "fahrt"
+   },
+   "requires": [
+    "c_brandt_alibi"
+   ],
+   "supports": []
+  },
+  {
+   "id": "c_death_time",
+   "type": "statement",
+   "text": "Als Arzt schätzt Brandt den Tod auf zwischen neun und halb zehn.",
+   "source": {
+    "kind": "statement",
+    "person": "brandt",
+    "topic": "leiche"
+   },
+   "requires": [],
+   "supports": [
+    "f_time"
+   ]
+  },
+  {
+   "id": "c_brandt_note",
+   "type": "statement",
+   "text": "Brandt räumt ein, dass es einen Schuldschein gab, behauptet aber, er sei längst beglichen.",
+   "source": {
+    "kind": "statement",
+    "person": "brandt",
+    "topic": "geld"
+   },
+   "requires": [
+    "c_burnt"
+   ],
+   "supports": [
+    "f_motive"
+   ]
+  },
+  {
+   "id": "c_lang_alibi",
+   "type": "statement",
+   "text": "Lang gibt an: um halb neun zu Fuß zum Gasthof 'Zum Anker', dort von zehn vor neun bis zehn.",
+   "source": [
+    {
+     "kind": "statement",
+     "person": "lang",
+     "topic": "alibi"
+    },
+    {
+     "kind": "statement",
+     "person": "hinrichs",
+     "topic": "aussagen"
+    }
+   ],
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_rain_lang",
+   "type": "statement",
+   "text": "Lang kam trocken im Gasthof an. Der Regen begann erst gegen neun, als er schon saß.",
+   "source": {
+    "kind": "statement",
+    "person": "lang",
+    "topic": "wetter"
+   },
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_lang_admits",
+   "type": "statement",
+   "text": "Lang gibt zu, 600 Mark aus der Kasse genommen zu haben. Darum ging der Streit um Viertel nach acht.",
+   "source": {
+    "kind": "present",
+    "person": "lang",
+    "clue": "c_ledger"
+   },
+   "requires": [
+    "c_ledger"
+   ],
+   "supports": []
+  },
+  {
+   "id": "c_debt",
+   "type": "statement",
+   "text": "Lang weiß aus den Büchern: Dr. Brandt schuldete Falkenrath 4.000 Mark, fällig am Monatsende.",
+   "source": {
+    "kind": "present",
+    "person": "lang",
+    "clue": "c_ledger"
+   },
+   "requires": [
+    "c_ledger"
+   ],
+   "supports": [
+    "f_motive"
+   ]
+  },
+  {
+   "id": "c_helene_alibi",
+   "type": "statement",
+   "text": "Helene gibt an, von halb neun bis halb zehn im Musikzimmer Klavier gespielt zu haben.",
+   "source": [
+    {
+     "kind": "statement",
+     "person": "helene",
+     "topic": "alibi"
+    },
+    {
+     "kind": "statement",
+     "person": "hinrichs",
+     "topic": "aussagen"
+    }
+   ],
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_rain_helene",
+   "type": "statement",
+   "text": "Helene schloss um neun das Fenster zum Hof, weil der Regen einsetzte.",
+   "source": {
+    "kind": "statement",
+    "person": "helene",
+    "topic": "seen_heard"
+   },
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_lantern",
+   "type": "statement",
+   "text": "Als Helene um neun das Fenster schloss, brannte die Laterne der Doktorkutsche noch im Hof.",
+   "source": {
+    "kind": "statement",
+    "person": "helene",
+    "topic": "seen_heard"
+   },
+   "requires": [
+    "c_brandt_alibi"
+   ],
+   "supports": [
+    "f_culprit"
+   ]
+  },
+  {
+   "id": "c_threat",
+   "type": "statement",
+   "text": "Beim Abendessen sagte Falkenrath laut Helene: 'Der Doktor wird mich noch kennenlernen.'",
+   "source": {
+    "kind": "statement",
+    "person": "helene",
+    "topic": "abendessen"
+   },
+   "requires": [],
+   "supports": [
+    "f_motive"
+   ]
+  },
+  {
+   "id": "c_helene_admits",
+   "type": "statement",
+   "text": "Helene gibt zu: von fünf nach neun bis halb zehn war sie bei Martha in der Küche, wegen eines Briefes an ihren Verlobten.",
+   "source": [
+    {
+     "kind": "present",
+     "person": "helene",
+     "clue": "c_piano"
+    },
+    {
+     "kind": "present",
+     "person": "helene",
+     "clue": "c_letter"
+    }
+   ],
+   "requires": [
+    [
+     "c_piano",
+     "c_letter"
+    ]
+   ],
+   "supports": [
+    "f_helene_cleared",
+    "f_martha_cleared"
+   ]
+  },
+  {
+   "id": "c_martha_alibi",
+   "type": "statement",
+   "text": "Martha gibt an, den ganzen Abend in der Küche gewesen zu sein, außer um 20:45 (Tee) und 22:30 (Tablett holen).",
+   "source": [
+    {
+     "kind": "statement",
+     "person": "martha",
+     "topic": "alibi"
+    },
+    {
+     "kind": "statement",
+     "person": "hinrichs",
+     "topic": "aussagen"
+    }
+   ],
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_alive",
+   "type": "statement",
+   "text": "Um 20:45 brachte Martha den Tee: Falkenrath lebte, die Uhr lief, beide Gewichte hingen im offenen Kasten. In der Halle zog Dr. Brandt gerade den Mantel an.",
+   "source": {
+    "kind": "statement",
+    "person": "martha",
+    "topic": "tee"
+   },
+   "requires": [],
+   "supports": [
+    "f_time",
+    "f_weapon"
+   ]
+  },
+  {
+   "id": "c_piano",
+   "type": "statement",
+   "text": "Martha hörte das Klavier um neun verstummen, gerade als der Regen einsetzte.",
+   "source": {
+    "kind": "statement",
+    "person": "martha",
+    "topic": "seen_heard"
+   },
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_coat",
+   "type": "statement",
+   "text": "Um 21:45 nahm Martha Brandts Mantel ab. Er war kaum feucht.",
+   "source": {
+    "kind": "statement",
+    "person": "martha",
+    "topic": "rueckkehr"
+   },
+   "requires": [
+    "c_brandt_alibi"
+   ],
+   "supports": [
+    "f_culprit"
+   ]
+  },
+  {
+   "id": "c_notes_kept",
+   "type": "statement",
+   "text": "Laut Martha lagen die Schuldscheine immer in der grünen Mappe. Am Nachmittag war sie noch gefüllt.",
+   "source": {
+    "kind": "statement",
+    "person": "martha",
+    "topic": "mappe"
+   },
+   "requires": [
+    "c_folder"
+   ],
+   "supports": [
+    "f_motive"
+   ]
+  },
+  {
+   "id": "c_lang_left",
+   "type": "statement",
+   "text": "Martha sah Lang um halb neun das Haus zu Fuß durch die Vordertür verlassen.",
+   "source": {
+    "kind": "statement",
+    "person": "martha",
+    "topic": "lang"
+   },
+   "requires": [],
+   "supports": [
+    "f_lang_cleared"
+   ]
+  },
+  {
+   "id": "c_martha_confirms",
+   "type": "statement",
+   "text": "Martha bestätigt: Helene war von fünf nach neun bis halb zehn bei ihr in der Küche.",
+   "source": {
+    "kind": "present",
+    "person": "martha",
+    "clue": "c_helene_admits"
+   },
+   "requires": [
+    "c_helene_admits"
+   ],
+   "supports": [
+    "f_helene_cleared",
+    "f_martha_cleared"
+   ]
+  },
+  {
+   "id": "c_wound",
+   "type": "statement",
+   "text": "Hinrichs: Die Wunde stammt von einem schweren, glatten, runden Gegenstand, nicht von einer Kante.",
+   "source": {
+    "kind": "statement",
+    "person": "hinrichs",
+    "topic": "leiche"
+   },
+   "requires": [],
+   "supports": [
+    "f_weapon"
+   ]
+  },
+  {
+   "id": "c_side_door",
+   "type": "statement",
+   "text": "Hinrichs: Die Seitentür vom Arbeitszimmer zum Hof war unverschlossen.",
+   "source": {
+    "kind": "statement",
+    "person": "hinrichs",
+    "topic": "haus"
+   },
+   "requires": [],
+   "supports": []
+  },
+  {
+   "id": "c_inn",
+   "type": "check",
+   "text": "Der Wirt bestätigt: Lang saß von zehn vor neun bis zehn im 'Anker' und kam trocken an. Der Regen begann um neun.",
+   "source": {
+    "kind": "statement",
+    "person": "hinrichs",
+    "topic": "gasthof"
+   },
+   "requires": [
+    "c_lang_alibi"
+   ],
+   "supports": [
+    "f_lang_cleared"
+   ]
+  },
+  {
+   "id": "c_widow",
+   "type": "check",
+   "text": "Witwe Petersen: 'Der Doktor war gestern Abend nicht bei mir.'",
+   "source": {
+    "kind": "statement",
+    "person": "hinrichs",
+    "topic": "witwe"
+   },
+   "requires": [
+    "c_brandt_alibi"
+   ],
+   "supports": [
+    "f_culprit"
+   ]
+  },
+  {
+   "id": "c_rain_contra",
+   "type": "contradiction",
+   "text": "Widerspruch: Brandt will um 20:45 losgefahren, nach zehn Minuten angekommen und schon auf dem Hinweg nass geworden sein. Der Regen begann aber erst um 21:00.",
+   "source": {
+    "kind": "deduction"
+   },
+   "requires": [
+    "c_brandt_wet",
+    [
+     "c_piano",
+     "c_rain_lang",
+     "c_rain_helene",
+     "c_inn"
+    ]
+   ],
+   "supports": [
+    "f_culprit"
+   ]
+  },
+  {
+   "id": "c_alibi_broken",
+   "type": "contradiction",
+   "text": "Brandts Alibi ist widerlegt: Die Witwe hat ihn nicht gesehen, und alles am Haus spricht dafür, dass er den Hof nie verlassen hat.",
+   "source": {
+    "kind": "deduction"
+   },
+   "requires": [
+    "c_widow",
+    [
+     "c_coat",
+     "c_tracks"
+    ],
+    [
+     "c_lantern",
+     "c_rain_contra"
+    ]
+   ],
+   "supports": [
+    "f_culprit"
+   ]
+  },
+  {
+   "id": "c_confession",
+   "type": "statement",
+   "text": "Brandt gesteht: Er bat um Aufschub, Falkenrath lachte ihn aus, und er griff nach dem Gewicht.",
+   "source": {
+    "kind": "present",
+    "person": "brandt",
+    "clue": "c_alibi_broken"
+   },
+   "requires": [
+    "c_alibi_broken"
+   ],
+   "supports": [
+    "f_culprit",
+    "f_motive"
+   ]
+  }
+ ],
+ "suspects": [
+  {
+   "person": "brandt",
+   "motive": "Schuldschein über 4.000 Mark, fällig am Monatsende; Falkenrath drohte mit dem Gericht.",
+   "alibi_claim": "Krankenbesuch bei der Witwe Petersen, 20:45 bis 21:45.",
+   "lie": "Er hat den Hof nie verlassen; er verschweigt den Schuldschein."
+  },
+  {
+   "person": "lang",
+   "motive": "Er hat 600 Mark unterschlagen, und Falkenrath hatte es bemerkt.",
+   "alibi_claim": "Gasthof Zum Anker, 20:50 bis 22:00.",
+   "lie": "Der Streit sei um eine Lieferung gegangen."
+  },
+  {
+   "person": "helene",
+   "motive": "Der Onkel wollte sie enterben, falls sie den Maler heiratet.",
+   "alibi_claim": "Klavier im Musikzimmer, 20:30 bis 21:30.",
+   "lie": "Sie spielte nur bis neun und war dann in der Küche."
+  },
+  {
+   "person": "martha",
+   "motive": "Kündigung zum Quartalsende, weil sie Silberlöffel versetzt hat.",
+   "alibi_claim": "Den ganzen Abend in der Küche.",
+   "lie": "Sie bestreitet die Kündigung und verschweigt Helenes Besuch."
+  }
+ ],
+ "decor": [
+  {
+   "place": "study",
+   "name": "Bücherregal"
+  },
+  {
+   "place": "study",
+   "name": "Globus"
+  },
+  {
+   "place": "hall",
+   "name": "Garderobe"
+  },
+  {
+   "place": "hall",
+   "name": "Schirmständer"
+  },
+  {
+   "place": "music",
+   "name": "Klavier"
+  },
+  {
+   "place": "music",
+   "name": "Notenständer"
+  },
+  {
+   "place": "kitchen",
+   "name": "Herd"
+  },
+  {
+   "place": "kitchen",
+   "name": "Geschirrschrank"
+  },
+  {
+   "place": "dining",
+   "name": "Esstisch"
+  },
+  {
+   "place": "dining",
+   "name": "Anrichte"
+  },
+  {
+   "place": "yard",
+   "name": "Brunnen"
+  },
+  {
+   "place": "yard",
+   "name": "Holzstapel"
+  },
+  {
+   "place": "coach_house",
+   "name": "Kutsche des Doktors"
+  }
+ ],
+ "world_constraints": [
+  {
+   "type": "sees",
+   "from": "music",
+   "to": "yard",
+   "why": "Helene sieht vom Fenster die Kutschenlaterne im Hof."
+  },
+  {
+   "type": "outside_door",
+   "room": "study",
+   "to": "yard",
+   "why": "Brandt kommt ungesehen durch die Seitentür."
+  },
+  {
+   "type": "path_avoids",
+   "from": "coach_house",
+   "to": "study",
+   "avoid": [
+    "kitchen",
+    "hall",
+    "music",
+    "dining",
+    "corridor"
+   ],
+   "why": "Brandt geht von der Remise ins Arbeitszimmer, ohne durch das Haus zu müssen."
+  },
+  {
+   "type": "closer",
+   "from": "kitchen",
+   "near": "music",
+   "far": "study",
+   "why": "Martha hört das Klavier, aber nicht den Schlag."
+  },
+  {
+   "type": "on_path",
+   "object": "regentonne",
+   "from": "study",
+   "to": "coach_house",
+   "avoid": [
+    "kitchen",
+    "hall",
+    "music",
+    "dining",
+    "corridor"
+   ],
+   "within": 4,
+   "why": "Brandt wirft das Gewicht auf dem Weg zur Remise in die Tonne."
+  }
+ ],
+ "dialog": {
+  "brandt": {
+   "intro": "Dr. Brandt, der Hausarzt. Eine furchtbare Sache. Fragen Sie, ich habe nichts zu verbergen.",
+   "topics": {
+    "alibi": {
+     "label": "Wo er am Abend war",
+     "examples": [
+      "Wo waren Sie gestern Abend?",
+      "Was haben Sie zwischen neun und zehn gemacht?",
+      "Haben Sie ein Alibi?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Um Viertel vor neun fuhr ich zur Witwe Petersen, ein Krankenbesuch. Zehn Minuten Weg. Um Viertel vor zehn war ich zurück.",
+       "gives": [
+        "c_brandt_alibi"
+       ]
+      }
+     ]
+    },
+    "fahrt": {
+     "label": "Die Fahrt zur Witwe Petersen",
+     "examples": [
+      "Wie war die Fahrt zur Witwe?",
+      "Erzählen Sie von dem Weg dorthin.",
+      "Sind Sie mit der Kutsche gefahren?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Welche Fahrt meinen Sie? Fragen Sie mich erst, wo ich gewesen bin.",
+       "gives": []
+      },
+      {
+       "requires": [
+        "c_brandt_alibi"
+       ],
+       "say": "Eine scheußliche Fahrt im offenen Wagen. Schon auf dem Hinweg wurde ich bis auf die Haut nass.",
+       "gives": [
+        "c_brandt_wet"
+       ]
+      }
+     ]
+    },
+    "leiche": {
+     "label": "Sein ärztlicher Befund am Toten",
+     "examples": [
+      "Wann ist er gestorben?",
+      "Was können Sie als Arzt über den Toten sagen?",
+      "Haben Sie die Leiche untersucht?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Ich habe ihn um halb elf untersucht. Nach Körperwärme und Starre trat der Tod zwischen neun und halb zehn ein. Ein einziger Schlag auf den Hinterkopf.",
+       "gives": [
+        "c_death_time"
+       ]
+      }
+     ]
+    },
+    "geld": {
+     "label": "Schulden und Schuldschein",
+     "examples": [
+      "Hatten Sie Schulden bei Falkenrath?",
+      "Schuldeten Sie ihm Geld?",
+      "Was wissen Sie von einem Schuldschein?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Geldangelegenheiten unter Herren gehen die Polizei nichts an. Konrad und ich waren seit zwanzig Jahren Freunde.",
+       "gives": []
+      },
+      {
+       "requires": [
+        "c_burnt"
+       ],
+       "say": "Ach, dieser Fetzen aus dem Kamin. Ja, es gab einmal einen Schein. Längst beglichen. Konrad wird ihn selbst verbrannt haben.",
+       "gives": [
+        "c_brandt_note"
+       ]
+      }
+     ]
+    },
+    "victim": {
+     "label": "Sein Verhältnis zu Falkenrath",
+     "examples": [
+      "Wie standen Sie zu Falkenrath?",
+      "Waren Sie mit ihm befreundet?",
+      "Was für ein Mensch war der Tote?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Ein schwieriger Mann, aber mein ältester Freund. Ich habe seine Frau bis zu ihrem Tod behandelt.",
+       "gives": []
+      }
+     ]
+    },
+    "suspicion": {
+     "label": "Wen er verdächtigt",
+     "examples": [
+      "Wem trauen Sie die Tat zu?",
+      "Wer hatte einen Grund, ihn zu töten?",
+      "Wen verdächtigen Sie?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Wenn Sie mich fragen: Sehen Sie sich Herrn Lang an. Der Streit um Viertel nach acht war bis in die Halle zu hören.",
+       "gives": []
+      }
+     ]
+    },
+    "seen_heard": {
+     "label": "Was er am Abend gesehen oder gehört hat",
+     "examples": [
+      "Haben Sie etwas Ungewöhnliches bemerkt?",
+      "Ist Ihnen am Abend etwas aufgefallen?",
+      "Haben Sie etwas gehört?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Bis ich ging, nur den Streit zwischen Konrad und Herrn Lang um Viertel nach acht. Danach war ich ja außer Haus.",
+       "gives": []
+      }
+     ]
+    }
+   },
+   "present": {
+    "c_rain_contra": {
+     "say": "Dann habe ich mich in der Zeit geirrt. Bei solchem Wetter schaut ein Arzt nicht auf die Uhr.",
+     "gives": []
+    },
+    "c_widow": {
+     "say": "Die gute Frau ist achtzig und verwechselt die Tage.",
+     "gives": []
+    },
+    "c_alibi_broken": {
+     "say": "…Genug. Ich bat ihn um Aufschub, einen Monat nur. Er lachte mich aus und drehte mir den Rücken zu. Das Gewicht hing im offenen Kasten. Ich habe nicht nachgedacht.",
+     "gives": [
+      "c_confession"
+     ]
+    }
+   },
+   "present_default": "Ich wüsste nicht, was das mit mir zu tun hat.",
+   "fallback": [
+    "Ich verstehe die Frage nicht ganz.",
+    "Dazu kann ich Ihnen nichts sagen.",
+    "Fragen Sie genauer. Ich bin Arzt, kein Hellseher."
+   ]
+  },
+  "lang": {
+   "intro": "Lang. Machen Sie es kurz, ich habe eine Firma zu retten.",
+   "topics": {
+    "alibi": {
+     "label": "Wo er am Abend war",
+     "examples": [
+      "Wo waren Sie gestern Abend?",
+      "Was haben Sie nach halb neun gemacht?",
+      "Haben Sie ein Alibi?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Nach dem Gespräch mit Konrad bin ich um halb neun gegangen. Zu Fuß ins Dorf, in den 'Anker'. Von zehn vor neun bis zehn saß ich dort. Fragen Sie den Wirt.",
+       "gives": [
+        "c_lang_alibi"
+       ]
+      }
+     ]
+    },
+    "streit": {
+     "label": "Der Streit mit Falkenrath um Viertel nach acht",
+     "examples": [
+      "Worüber haben Sie mit Falkenrath gestritten?",
+      "Was war das für ein Streit im Arbeitszimmer?",
+      "Warum wurde es zwischen Ihnen laut?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Geschäftliches. Eine Lieferung nach Bremen, die sich verzögert hat. Nichts von Belang.",
+       "gives": []
+      },
+      {
+       "requires": [
+        "c_lang_admits"
+       ],
+       "say": "Sie wissen es ja schon. Es ging um die 600 Mark.",
+       "gives": []
+      }
+     ]
+    },
+    "wetter": {
+     "label": "Regen und Fußweg ins Dorf",
+     "examples": [
+      "Sind Sie in den Regen gekommen?",
+      "Wann fing es an zu regnen?",
+      "Wie war das Wetter auf dem Weg?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Ich kam trocken an. Es fing erst an zu schütten, als ich schon beim ersten Glas saß, gegen neun.",
+       "gives": [
+        "c_rain_lang"
+       ]
+      }
+     ]
+    },
+    "brandt": {
+     "label": "Dr. Brandt und dessen Geld",
+     "examples": [
+      "Was wissen Sie über Dr. Brandt?",
+      "Hatte der Doktor Geldsorgen?",
+      "Wer schuldete Falkenrath Geld?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Der Doktor ist ein Ehrenmann. Über fremde Finanzen rede ich nicht.",
+       "gives": []
+      },
+      {
+       "requires": [
+        "c_debt"
+       ],
+       "say": "Wie gesagt: 4.000 Mark, fällig am Monatsende. Konrad wollte keinen Tag länger warten.",
+       "gives": []
+      }
+     ]
+    },
+    "victim": {
+     "label": "Sein Verhältnis zu Falkenrath",
+     "examples": [
+      "Wie standen Sie zu Falkenrath?",
+      "Wie lange waren Sie Partner?",
+      "Was für ein Mensch war der Tote?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Zwölf Jahre Partner. Er baute die Uhren, ich verkaufte sie. Leicht war er nicht.",
+       "gives": []
+      }
+     ]
+    },
+    "seen_heard": {
+     "label": "Was er am Abend gesehen oder gehört hat",
+     "examples": [
+      "Haben Sie etwas Ungewöhnliches bemerkt?",
+      "Ist Ihnen am Abend etwas aufgefallen?",
+      "Haben Sie etwas gehört?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Als ich ging, saß Konrad am Schreibtisch, wütend, aber sehr lebendig. Der Doktor stand rauchend in der Halle.",
+       "gives": []
+      }
+     ]
+    },
+    "suspicion": {
+     "label": "Wen er verdächtigt",
+     "examples": [
+      "Wem trauen Sie die Tat zu?",
+      "Wer hatte einen Grund, ihn zu töten?",
+      "Wen verdächtigen Sie?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Ich verdächtige niemanden. Aber fragen Sie die Kruse, warum sie neuerdings so nervös ist.",
+       "gives": []
+      }
+     ]
+    }
+   },
+   "present": {
+    "c_ledger": {
+     "say": "Also gut. Ja, ich habe 600 Mark genommen, und Konrad hat es gemerkt. Darum ging es um Viertel nach acht. Aber wenn Sie nach Geld suchen: Dr. Brandt schuldete ihm 4.000 Mark, fällig am Monatsende. Das steht in den Büchern.",
+     "gives": [
+      "c_lang_admits",
+      "c_debt"
+     ]
+    },
+    "c_inn": {
+     "say": "Sehen Sie. Ich sagte es doch.",
+     "gives": []
+    }
+   },
+   "present_default": "Und? Was soll ich damit?",
+   "fallback": [
+    "Was wollen Sie von mir hören?",
+    "Dazu fällt mir nichts ein.",
+    "Fragen Sie etwas, das ich beantworten kann."
+   ]
+  },
+  "helene": {
+   "intro": "Helene Falkenrath. Verzeihen Sie, ich habe kaum geschlafen.",
+   "topics": {
+    "alibi": {
+     "label": "Wo sie am Abend war",
+     "examples": [
+      "Wo waren Sie gestern Abend?",
+      "Was haben Sie nach dem Essen gemacht?",
+      "Haben Sie ein Alibi?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Ich war im Musikzimmer und habe Klavier gespielt. Von halb neun bis halb zehn.",
+       "gives": [
+        "c_helene_alibi"
+       ]
+      }
+     ]
+    },
+    "seen_heard": {
+     "label": "Was sie am Abend gesehen oder gehört hat, auch vom Fenster aus",
+     "examples": [
+      "Haben Sie etwas Ungewöhnliches gesehen?",
+      "Ist Ihnen am Abend etwas aufgefallen?",
+      "Was sahen Sie vom Fenster aus?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Um neun habe ich das Fenster zum Hof geschlossen, weil es zu regnen begann. Sonst nichts.",
+       "gives": [
+        "c_rain_helene"
+       ]
+      },
+      {
+       "requires": [
+        "c_brandt_alibi"
+       ],
+       "say": "Um neun habe ich das Fenster zum Hof geschlossen, weil es zu regnen begann. Merkwürdig: Die Laterne an der Kutsche des Doktors brannte da noch im Hof.",
+       "gives": [
+        "c_rain_helene",
+        "c_lantern"
+       ]
+      }
+     ]
+    },
+    "abendessen": {
+     "label": "Das Abendessen und die Stimmung bei Tisch",
+     "examples": [
+      "Wie war die Stimmung beim Abendessen?",
+      "Was hat Ihr Onkel beim Essen gesagt?",
+      "Gab es Streit bei Tisch?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Der Onkel war gereizt. Einmal sagte er, ohne jemanden anzusehen: 'Der Doktor wird mich noch kennenlernen.' Dr. Brandt hat nur gelächelt.",
+       "gives": [
+        "c_threat"
+       ]
+      }
+     ]
+    },
+    "testament": {
+     "label": "Erbe, Testament und Verlobung",
+     "examples": [
+      "Wussten Sie vom Testament?",
+      "Wer erbt das Vermögen?",
+      "Wollte Ihr Onkel Sie enterben?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Ich bin seine einzige Verwandte. Mehr gibt es dazu nicht zu sagen.",
+       "gives": []
+      },
+      {
+       "requires": [
+        "c_papers"
+       ],
+       "say": "Sie haben den Entwurf gelesen. Ja, ich bin verlobt, mit Julius Arndt. Der Onkel hat getobt. Aber unterschrieben hat er nichts.",
+       "gives": []
+      }
+     ]
+    },
+    "victim": {
+     "label": "Ihr Verhältnis zum Onkel",
+     "examples": [
+      "Wie standen Sie zu Ihrem Onkel?",
+      "Haben Sie sich mit ihm verstanden?",
+      "Was für ein Mensch war er?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Er hat mich aufgezogen. Er war streng, und er meinte, alles ließe sich stellen wie eine Uhr. Auch Menschen.",
+       "gives": []
+      }
+     ]
+    },
+    "suspicion": {
+     "label": "Wen sie verdächtigt",
+     "examples": [
+      "Wem trauen Sie die Tat zu?",
+      "Wer hatte einen Grund, ihn zu töten?",
+      "Wen verdächtigen Sie?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Ich will niemanden beschuldigen. Aber Herr Lang und der Onkel haben sich angeschrien, das hat das ganze Haus gehört.",
+       "gives": []
+      }
+     ]
+    }
+   },
+   "present": {
+    "c_piano": {
+     "say": "Martha hat es also gehört. Gut. Um fünf nach neun bin ich in die Küche gegangen. Martha sollte heimlich einen Brief an meinen Verlobten aufgeben. Ich blieb bis halb zehn bei ihr. Ich habe gelogen, weil der Onkel nichts erfahren durfte.",
+     "gives": [
+      "c_helene_admits"
+     ]
+    },
+    "c_letter": {
+     "say": "Sie haben den Brief gefunden. Dann wissen Sie es. Um fünf nach neun war ich bei Martha in der Küche und blieb bis halb zehn. Ich habe gelogen, weil der Onkel nichts erfahren durfte.",
+     "gives": [
+      "c_helene_admits"
+     ]
+    }
+   },
+   "present_default": "Das sagt mir nichts.",
+   "fallback": [
+    "Ich verstehe nicht, was Sie meinen.",
+    "Darüber weiß ich nichts.",
+    "Bitte, fragen Sie etwas anderes."
+   ]
+  },
+  "martha": {
+   "intro": "Kruse. Zwanzig Jahre im Haus. Fragen Sie, aber die Kartoffeln schälen sich nicht von allein.",
+   "topics": {
+    "alibi": {
+     "label": "Wo sie am Abend war",
+     "examples": [
+      "Wo waren Sie gestern Abend?",
+      "Was haben Sie den Abend über gemacht?",
+      "Haben Sie ein Alibi?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "In der Küche, wo sonst. Den ganzen Abend. Nur um Viertel vor neun hab ich dem Herrn den Tee gebracht, und um halb elf wollte ich das Tablett holen. Da lag er.",
+       "gives": [
+        "c_martha_alibi"
+       ]
+      }
+     ]
+    },
+    "tee": {
+     "label": "Der Tee um Viertel vor neun, das letzte Mal lebend gesehen",
+     "examples": [
+      "Wann haben Sie Herrn Falkenrath zuletzt gesehen?",
+      "Lebte er noch, als Sie den Tee brachten?",
+      "Wie sah es im Arbeitszimmer aus, als Sie dort waren?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Um Viertel vor neun, mit dem Tee. Er stand an der Standuhr und stellte daran herum, der Kasten offen, beide Gewichte drin, und sie tickte. In der Halle zog der Doktor gerade den Mantel an.",
+       "gives": [
+        "c_alive"
+       ]
+      }
+     ]
+    },
+    "seen_heard": {
+     "label": "Was sie am Abend gehört hat",
+     "examples": [
+      "Haben Sie etwas gehört?",
+      "War am Abend etwas zu hören?",
+      "Bis wann wurde Klavier gespielt?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Das Klavier hab ich bis neun gehört. Dann war Schluss, gerade als der Regen gegen die Scheiben schlug. Aus dem Arbeitszimmer hört man in der Küche nichts.",
+       "gives": [
+        "c_piano"
+       ]
+      }
+     ]
+    },
+    "rueckkehr": {
+     "label": "Die Rückkehr von Dr. Brandt um Viertel vor zehn und sein Mantel",
+     "examples": [
+      "Wann kam der Doktor zurück?",
+      "Wie sah Dr. Brandt aus, als er wiederkam?",
+      "Ist Ihnen an Dr. Brandt etwas aufgefallen?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Um Viertel vor zehn stand er in der Halle. Ich hab ihm den Mantel abgenommen.",
+       "gives": []
+      },
+      {
+       "requires": [
+        "c_brandt_alibi"
+       ],
+       "say": "Um Viertel vor zehn stand er in der Halle. Eine Stunde im offenen Wagen will er gefahren sein? Der Mantel war kaum feucht, den hab ich in der Hand gehabt.",
+       "gives": [
+        "c_coat"
+       ]
+      }
+     ]
+    },
+    "mappe": {
+     "label": "Die grüne Mappe und die Schuldscheine",
+     "examples": [
+      "Was war in der grünen Mappe?",
+      "Wo bewahrte er die Schuldscheine auf?",
+      "Fehlt etwas im Schreibtisch?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "An den Schreibtisch vom Herrn geh ich nicht.",
+       "gives": []
+      },
+      {
+       "requires": [
+        "c_folder"
+       ],
+       "say": "Leer? Da lagen immer die Schuldscheine drin. Gestern Nachmittag war sie noch dick gefüllt, das hab ich beim Staubwischen gesehen.",
+       "gives": [
+        "c_notes_kept"
+       ]
+      }
+     ]
+    },
+    "lang": {
+     "label": "Herr Lang und sein Weggang",
+     "examples": [
+      "Wann ging Herr Lang?",
+      "Haben Sie Lang das Haus verlassen sehen?",
+      "Was wissen Sie über den Streit mit Lang?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Laut war es um Viertel nach acht. Um halb neun ist Herr Lang zur Vordertür raus, zu Fuß, ohne Gruß.",
+       "gives": [
+        "c_lang_left"
+       ]
+      }
+     ]
+    },
+    "kuendigung": {
+     "label": "Ihre Kündigung und das Silber",
+     "examples": [
+      "Sollten Sie entlassen werden?",
+      "Stimmt es, dass Ihnen gekündigt wurde?",
+      "Was ist mit dem Silber?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Zwanzig Jahre bin ich im Haus. Wer redet so einen Unsinn?",
+       "gives": []
+      },
+      {
+       "requires": [
+        "c_papers"
+       ],
+       "say": "Ja doch. Ich hab drei Silberlöffel versetzt, für meinen kranken Bruder. Der Herr hat's gemerkt. Aber deswegen schlägt man keinen tot.",
+       "gives": []
+      }
+     ]
+    },
+    "victim": {
+     "label": "Ihr Verhältnis zu Falkenrath",
+     "examples": [
+      "Wie standen Sie zu Herrn Falkenrath?",
+      "War er ein guter Dienstherr?",
+      "Was für ein Mensch war er?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Ein harter Herr, aber gerecht. Zwanzig Jahre hab ich ihm den Haushalt geführt.",
+       "gives": []
+      }
+     ]
+    },
+    "suspicion": {
+     "label": "Wen sie verdächtigt",
+     "examples": [
+      "Wem trauen Sie die Tat zu?",
+      "Wer hatte einen Grund, ihn zu töten?",
+      "Wen verdächtigen Sie?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Ich sag nichts gegen die Herrschaften. Aber der Herr Lang ist im Zorn gegangen.",
+       "gives": []
+      }
+     ]
+    }
+   },
+   "present": {
+    "c_helene_admits": {
+     "say": "Wenn das Fräulein es selbst gesagt hat, darf ich auch. Ja, von fünf nach neun bis halb zehn saß sie bei mir am Küchentisch.",
+     "gives": [
+      "c_martha_confirms"
+     ]
+    },
+    "c_letter": {
+     "say": "Den Brief hat mir das Fräulein gegeben. Mehr sag ich nicht ohne ihre Erlaubnis.",
+     "gives": []
+    }
+   },
+   "present_default": "Damit kann ich nichts anfangen.",
+   "fallback": [
+    "Was meinen Sie damit?",
+    "Davon weiß ich nichts.",
+    "Reden Sie deutlich, ich hab zu tun."
+   ]
+  },
+  "hinrichs": {
+   "intro": "Wachtmeister Hinrichs, zu Diensten. Ich habe das Haus abgeriegelt und die Aussagen aufgenommen. Wenn im Dorf etwas zu prüfen ist, schicken Sie mich.",
+   "topics": {
+    "aussagen": {
+     "label": "Protokoll: was alle vier über ihren Abend angegeben haben (alle Alibis)",
+     "examples": [
+      "Was haben die vier ausgesagt?",
+      "Wo wollen die Verdächtigen gewesen sein?",
+      "Lesen Sie mir das Protokoll vor."
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Der Doktor: Krankenbesuch bei der Witwe Petersen, Viertel vor neun bis Viertel vor zehn. Herr Lang: ab halb neun zu Fuß in den 'Anker', bis zehn. Das Fräulein: Klavier im Musikzimmer, halb neun bis halb zehn. Frau Kruse: Küche, bis auf den Tee um Viertel vor neun.",
+       "gives": [
+        "c_brandt_alibi",
+        "c_lang_alibi",
+        "c_helene_alibi",
+        "c_martha_alibi"
+       ]
+      }
+     ]
+    },
+    "leiche": {
+     "label": "Die Wunde des Toten und womit zugeschlagen wurde",
+     "examples": [
+      "Was wissen wir über die Wunde?",
+      "Wie wurde er getötet?",
+      "Womit wurde zugeschlagen?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Ein Schlag von hinten. Die Wunde stammt von etwas Schwerem, Glattem, Rundem. Keine Kante. Gefunden haben wir die Waffe nicht.",
+       "gives": [
+        "c_wound"
+       ]
+      }
+     ]
+    },
+    "haus": {
+     "label": "Türen und Zugänge",
+     "examples": [
+      "Waren die Türen verschlossen?",
+      "Wie kommt man ins Arbeitszimmer?",
+      "Gab es Einbruchsspuren?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Kein Einbruch. Aber die Seitentür vom Arbeitszimmer zum Hof war unverschlossen.",
+       "gives": [
+        "c_side_door"
+       ]
+      }
+     ]
+    },
+    "gasthof": {
+     "label": "Auftrag: im Gasthof nachfragen, ob Lang wirklich dort war",
+     "examples": [
+      "Prüfen Sie Langs Alibi im Gasthof.",
+      "Fragen Sie den Wirt vom Anker.",
+      "Stimmt es, dass Lang im Wirtshaus war?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Welche Angabe soll ich prüfen? Hören Sie erst, was Herr Lang sagt.",
+       "gives": []
+      },
+      {
+       "requires": [
+        "c_lang_alibi"
+       ],
+       "say": "Bin gleich hinübergeritten. Der Wirt bestätigt: Herr Lang saß von zehn vor neun bis zehn im 'Anker' und kam trocken an. Der Regen fing um neun an.",
+       "gives": [
+        "c_inn"
+       ]
+      }
+     ]
+    },
+    "witwe": {
+     "label": "Auftrag: bei der Witwe Petersen nachfragen, ob der Doktor wirklich dort war",
+     "examples": [
+      "Prüfen Sie den Besuch bei der Witwe Petersen.",
+      "Fragen Sie die Witwe, ob der Doktor da war.",
+      "Stimmt die Geschichte mit dem Krankenbesuch?"
+     ],
+     "lines": [
+      {
+       "requires": [],
+       "say": "Welche Angabe soll ich prüfen? Hören Sie erst, was der Doktor sagt.",
+       "gives": []
+      },
+      {
+       "requires": [
+        "c_brandt_alibi"
+       ],
+       "say": "Ich war bei ihr. Witwe Petersen sagt wörtlich: 'Der Doktor war gestern Abend nicht bei mir.'",
+       "gives": [
+        "c_widow"
+       ]
+      }
+     ]
+    }
+   },
+   "present": {},
+   "present_default": "Hab ich notiert, Herr Kommissar.",
+   "fallback": [
+    "Wie meinen, Herr Kommissar?",
+    "Das weiß ich leider nicht.",
+    "Da müssten Sie die Herrschaften selbst fragen."
+   ]
+  }
+ }
+}

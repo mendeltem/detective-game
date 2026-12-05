@@ -1,0 +1,262 @@
+[
+ {
+  "person": "brandt",
+  "text": "Wo haben Sie sich aufgehalten, als es passierte?",
+  "topic": "alibi"
+ },
+ {
+  "person": "brandt",
+  "text": "Sagen Sie mir, wo Sie zur Tatzeit steckten.",
+  "topic": "alibi"
+ },
+ {
+  "person": "brandt",
+  "text": "Und unterwegs zu Ihrer Patientin, wie lief das?",
+  "topic": "fahrt"
+ },
+ {
+  "person": "brandt",
+  "text": "Sie sind also im offenen Wagen gefahren?",
+  "topic": "fahrt"
+ },
+ {
+  "person": "brandt",
+  "text": "Um welche Uhrzeit trat der Tod ein?",
+  "topic": "leiche"
+ },
+ {
+  "person": "brandt",
+  "text": "Sie haben den Toten doch angesehen, was sagt der Mediziner?",
+  "topic": "leiche"
+ },
+ {
+  "person": "brandt",
+  "text": "Hat er Ihnen Geld geliehen?",
+  "topic": "geld"
+ },
+ {
+  "person": "brandt",
+  "text": "Dieses verbrannte Papier, war das Ihr Schein?",
+  "topic": "geld"
+ },
+ {
+  "person": "brandt",
+  "text": "Kannten Sie das Opfer gut?",
+  "topic": "victim"
+ },
+ {
+  "person": "brandt",
+  "text": "Wer war es Ihrer Meinung nach?",
+  "topic": "suspicion"
+ },
+ {
+  "person": "brandt",
+  "text": "Mögen Sie eigentlich Katzen?",
+  "topic": "unknown"
+ },
+ {
+  "person": "lang",
+  "text": "Wohin sind Sie nach dem Gespräch gegangen?",
+  "topic": "alibi"
+ },
+ {
+  "person": "lang",
+  "text": "Kann jemand bezeugen, wo Sie waren?",
+  "topic": "alibi"
+ },
+ {
+  "person": "lang",
+  "text": "Es soll laut geworden sein zwischen Ihnen und dem Toten. Worum ging es?",
+  "topic": "streit"
+ },
+ {
+  "person": "lang",
+  "text": "Weshalb der Krach um Viertel nach acht?",
+  "topic": "streit"
+ },
+ {
+  "person": "lang",
+  "text": "Wurden Sie nass auf dem Weg ins Dorf?",
+  "topic": "wetter"
+ },
+ {
+  "person": "lang",
+  "text": "Ab wann hat es geschüttet?",
+  "topic": "wetter"
+ },
+ {
+  "person": "lang",
+  "text": "Wie steht es um die Finanzen des Arztes?",
+  "topic": "brandt"
+ },
+ {
+  "person": "lang",
+  "text": "Wie kamen Sie mit Ihrem Kompagnon aus?",
+  "topic": "victim"
+ },
+ {
+  "person": "lang",
+  "text": "Was kostet bei Ihnen eine Taschenuhr?",
+  "topic": "unknown"
+ },
+ {
+  "person": "helene",
+  "text": "Womit haben Sie den Abend verbracht?",
+  "topic": "alibi"
+ },
+ {
+  "person": "helene",
+  "text": "Haben Sie draußen im Hof irgendetwas bemerkt?",
+  "topic": "seen_heard"
+ },
+ {
+  "person": "helene",
+  "text": "Als Sie am Fenster standen, was war da zu sehen?",
+  "topic": "seen_heard"
+ },
+ {
+  "person": "helene",
+  "text": "Worüber wurde bei Tisch gesprochen?",
+  "topic": "abendessen"
+ },
+ {
+  "person": "helene",
+  "text": "War Ihr Onkel während der Mahlzeit verärgert?",
+  "topic": "abendessen"
+ },
+ {
+  "person": "helene",
+  "text": "Wer bekommt jetzt das Geld und das Haus?",
+  "topic": "testament"
+ },
+ {
+  "person": "helene",
+  "text": "Sind Sie verlobt?",
+  "topic": "testament"
+ },
+ {
+  "person": "helene",
+  "text": "Hatten Sie Ihren Onkel gern?",
+  "topic": "victim"
+ },
+ {
+  "person": "martha",
+  "text": "Wo steckten Sie den Abend über?",
+  "topic": "alibi"
+ },
+ {
+  "person": "martha",
+  "text": "Als Sie das Tablett hineinbrachten, war da alles in Ordnung?",
+  "topic": "tee"
+ },
+ {
+  "person": "martha",
+  "text": "War der Herr noch am Leben, als Sie bei ihm waren?",
+  "topic": "tee"
+ },
+ {
+  "person": "martha",
+  "text": "Drang irgendein Geräusch bis zu Ihnen in die Küche?",
+  "topic": "seen_heard"
+ },
+ {
+  "person": "martha",
+  "text": "Wie lange hat das Fräulein musiziert?",
+  "topic": "seen_heard"
+ },
+ {
+  "person": "martha",
+  "text": "In welchem Zustand war der Mantel des Arztes?",
+  "topic": "rueckkehr"
+ },
+ {
+  "person": "martha",
+  "text": "Um wie viel Uhr stand der Arzt wieder in der Halle?",
+  "topic": "rueckkehr"
+ },
+ {
+  "person": "martha",
+  "text": "Diese Mappe ist leer. Was lag sonst darin?",
+  "topic": "mappe"
+ },
+ {
+  "person": "martha",
+  "text": "Ist der Geschäftspartner zu Fuß weggegangen?",
+  "topic": "lang"
+ },
+ {
+  "person": "martha",
+  "text": "Hat man Sie vor die Tür gesetzt?",
+  "topic": "kuendigung"
+ },
+ {
+  "person": "martha",
+  "text": "Fehlen im Haus Löffel?",
+  "topic": "kuendigung"
+ },
+ {
+  "person": "martha",
+  "text": "Wie wird morgen das Wetter?",
+  "topic": "unknown"
+ },
+ {
+  "person": "hinrichs",
+  "text": "Was steht in Ihren Notizen zu den Alibis?",
+  "topic": "aussagen"
+ },
+ {
+  "person": "hinrichs",
+  "text": "Was für eine Verletzung hat der Tote?",
+  "topic": "leiche"
+ },
+ {
+  "person": "hinrichs",
+  "text": "Welcher Gegenstand kommt als Waffe in Frage?",
+  "topic": "leiche"
+ },
+ {
+  "person": "hinrichs",
+  "text": "Konnte jemand von außen hinein?",
+  "topic": "haus"
+ },
+ {
+  "person": "hinrichs",
+  "text": "Reiten Sie ins Wirtshaus und fragen Sie nach Lang.",
+  "topic": "gasthof"
+ },
+ {
+  "person": "hinrichs",
+  "text": "Gehen Sie zur alten Petersen und fragen Sie nach dem Arzt.",
+  "topic": "witwe"
+ },
+ {
+  "person": "hinrichs",
+  "text": "War der Doktor wirklich bei seiner Patientin?",
+  "topic": "witwe"
+ },
+ {
+  "person": "hinrichs",
+  "text": "Haben Sie Kinder, Wachtmeister?",
+  "topic": "unknown"
+ },
+ {
+  "person": "lang",
+  "text": "Wie war der Abend bei Tisch?",
+  "topic": "unknown"
+ },
+ {
+  "person": "lang",
+  "text": "Wen halten Sie für den Mörder?",
+  "topic": "suspicion"
+ },
+ {
+  "person": "martha",
+  "text": "Wer könnte es gewesen sein?",
+  "topic": "suspicion"
+ },
+ {
+  "person": "brandt",
+  "text": "Fiel Ihnen an dem Abend irgendetwas Seltsames auf?",
+  "topic": "seen_heard"
+ }
+]

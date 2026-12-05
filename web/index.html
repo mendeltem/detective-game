@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Der Detektiv</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1 id="title">Der Detektiv</h1>
+  <span id="model" class="pill"></span>
+  <button id="btn-accuse">Anklage erheben</button>
+  <button id="btn-restart" class="quiet">Neu beginnen</button>
+</header>
+<main>
+  <section id="stage">
+    <canvas id="map"></canvas>
+    <div id="hint"></div>
+    <div id="dialog" hidden>
+      <div id="speaker"></div>
+      <div id="speech"></div>
+      <div id="gained"></div>
+      <form id="ask" autocomplete="off">
+        <input id="question" type="text" maxlength="300" placeholder="Ihre Frage …">
+        <button type="submit">Fragen</button>
+      </form>
+      <div id="topics"></div>
+      <div id="dialog-tools">
+        <select id="show-clue"></select>
+        <button id="btn-show" type="button">Hinweis vorlegen</button>
+        <button id="btn-topics" type="button" class="quiet">Themenhilfe</button>
+        <button id="btn-close" type="button" class="quiet">Schließen (Esc)</button>
+      </div>
+    </div>
+  </section>
+  <aside>
+    <h2>Notizbuch <span id="count"></span></h2>
+    <ol id="notes"></ol>
+  </aside>
+</main>
+<div id="overlay" hidden><div id="card"></div></div>
+<script src="game.js"></script>
+</body>
+</html>

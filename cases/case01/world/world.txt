@@ -1,0 +1,33 @@
+#######                           
+#.....#o,,,,,,,,,,,,,,,,d,,,,,,,, 
+#d....#,,,,,,,,,,,,,,,,,,,,,,,,,, 
+#.....+,,,,,,,,,,,,P,,,,,,,,,,,,, 
+#.....#,,,,,,,,,,,,,,,,,,,,,,,,,, 
+#.....#o,,,,,,,,,,,,,,,,,,,,,,,,, 
+#######,,,,,,,,,,,,,,,,,,,,d,,,,, 
+#########+################=#######
+#.o..o.....#.......#.............#
+#.........o#.......#d............#
+#o.........#.......#.............#
+#..........+.......+......P.....d#
+#..........#.......#.............#
+#d.........#.......#.............#
+#..d..o..o.#.......#.............#
+###############+##################
+#..........#.........#........d..#
+#.........d#d........#o..........#
+#d...P.....#....P....#.....P.....#
+#..........+...@.....+...........#
+#..........#.........#...........#
+#..........#........d#........d..#
+##################################
+
+# wall  . floor  , outside  + door  = window  o clue object  d decoration  P person  @ start
+Remise:        Kutsche des Doktors (1,2) [decor]
+Hof:           Viktor Lang (19,3); Regentonne (7,5); Aufgeweichter Hofboden (7,1); Brunnen (24,1) [decor]; Holzstapel (27,6) [decor]
+Arbeitszimmer: Standuhr (1,10); Kaminbesteck (2,8); Grüne Mappe (5,8); Kamin (10,9); Kassenbuch (9,14); Briefablage (6,14); Bücherregal (3,14) [decor]; Globus (1,13) [decor]
+Flur:          -
+Musikzimmer:   Helene Falkenrath (26,11); Klavier (20,9) [decor]; Notenständer (32,11) [decor]
+Esszimmer:     Dr. Emil Brandt (5,18); Esstisch (1,18) [decor]; Anrichte (10,17) [decor]
+Halle:         Wachtmeister Hinrichs (16,18); Garderobe (12,17) [decor]; Schirmständer (20,21) [decor]
+Küche:         Martha Kruse (27,18); Schürze am Haken (22,17); Herd (30,16) [decor]; Geschirrschrank (30,21) [decor]

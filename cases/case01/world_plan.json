@@ -1,0 +1,21 @@
+{
+  "case": "case01",
+  "note": "Rects are [x, y, width, height] of FLOOR tiles. Leave exactly 1 tile between two areas for the wall.",
+  "areas": [
+    {"id": "coach_house", "kind": "room", "rect": [1, 1, 5, 5]},
+    {"id": "yard", "kind": "outdoor", "rect": [7, 1, 26, 6]},
+    {"id": "study", "kind": "room", "rect": [1, 8, 10, 7]},
+    {"id": "corridor", "kind": "room", "rect": [12, 8, 7, 7]},
+    {"id": "music", "kind": "room", "rect": [20, 8, 13, 7]},
+    {"id": "dining", "kind": "room", "rect": [1, 16, 10, 6]},
+    {"id": "hall", "kind": "room", "rect": [12, 16, 9, 6]},
+    {"id": "kitchen", "kind": "room", "rect": [22, 16, 11, 6]}
+  ],
+  "doors": [
+    ["coach_house", "yard"], ["study", "yard"], ["study", "corridor"], ["corridor", "music"],
+    ["corridor", "hall"], ["hall", "dining"], ["hall", "kitchen"]
+  ],
+  "windows": [["music", "yard"]],
+  "pins": {"regentonne": [7, 5]},
+  "start": "hall"
+}
