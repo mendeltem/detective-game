@@ -202,7 +202,7 @@ async function autotest() {
   closeDialog();
   if (S.notes.length <= n0) fail("asking gave no notes");
   $("btn-accuse").click(); $("a-go").click(); await wait(400);
-  if (!$("a-out").textContent) fail("accusation gave no answer");
+  if (!($("a-out") ? $("a-out").textContent : $("card").textContent)) fail("accusation gave no answer");
   $("overlay").hidden = true;
   document.title = "AUTOTEST PASS notes=" + S.notes.length + " objects=" + W.objects.length;
 }

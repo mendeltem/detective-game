@@ -391,9 +391,7 @@
     "name": "Bühnendolch"
    },
    "requires": [],
-   "supports": [
-    "f_weapon"
-   ]
+   "supports": []
   },
   {
    "id": "c_cord",
@@ -500,9 +498,7 @@
     "name": "Seidenschal"
    },
    "requires": [],
-   "supports": [
-    "f_weapon"
-   ]
+   "supports": []
   },
   {
    "id": "c_phone_note",
@@ -530,9 +526,7 @@
     "name": "Fernsprecher"
    },
    "requires": [],
-   "supports": [
-    "f_weapon"
-   ]
+   "supports": []
   },
   {
    "id": "c_kessel_alibi",

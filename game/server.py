@@ -6,6 +6,7 @@ the names and what the player has earned. Start with ./run.sh, then open the pri
 """
 import json
 import os
+import random
 import sys
 import threading
 import urllib.request
@@ -73,11 +74,13 @@ def public_state():
     case, world = STATE["case"], dict(STATE["world"])
     world["objects"] = [{k: o[k] for k in ("id", "name", "area", "x", "y")} for o in world["objects"]]   # no clue ids
     suspects = [s["person"] for s in case["suspects"]]
+    people = [{"id": p["id"], "name": p["name"], "role": p["role"], "suspect": p["id"] in suspects, "short": p.get("short")}
+              for p in case["people"] if p["id"] in case.get("dialog", {})]
+    random.shuffle(people)                # the order of the choices must not give the culprit away
     return {
         "case_id": STATE["case_id"], "cases": case_ids(), "title": case["title"], "intro": case["intro"], "world": world,
-        "people": [{"id": p["id"], "name": p["name"], "role": p["role"], "suspect": p["id"] in suspects, "short": p.get("short")}
-                   for p in case["people"] if p["id"] in case.get("dialog", {})],
-        "options": case["options"], "notes": notes(),
+        "people": people,
+        "options": {k: random.sample(v, len(v)) for k, v in case["options"].items()}, "notes": notes(),
         "llm": {"ok": STATE["llm"], "model": CONFIG["llm_model"] if STATE["llm"] else None},
     }
 

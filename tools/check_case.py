@@ -235,6 +235,12 @@ def check(case):
         if not any(c["type"] == "contradiction" for c in support(answers["culprit"], held)):
             err.append("no contradiction clue against the culprit: only the culprit's story should contradict itself")
 
+    # ---- 8b. this is a game of questions: things alone must not prove who did it
+    silent = [c for c in clues if all(s.get("kind") in ("object", "deduction") for s in sources_of(c))]
+    have, _ = reachable(silent)
+    if "culprit" in answers and len([c for c in silent if c["id"] in have and answers["culprit"] in c.get("supports", [])]) >= MIN_AFTER_LOSS:
+        err.append("the culprit can be proven by examining things alone, without asking anybody a question")
+
     # ---- 9. world constraints name known places
     for wc in case.get("world_constraints", []):
         for key in ("from", "to", "a", "b", "room", "near", "far"):
